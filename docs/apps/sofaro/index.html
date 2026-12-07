@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en" style="--accent:#14E0C8;--accent2:#0FA3B1;--glow:#0E2A35">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sofaro – Media Player · AZ Apps Labs</title>
+  <meta name="description" content="Live TV with programme guide, movies, series and recordings from your own playlist, on your TV and your phone.">
+  <meta name="theme-color" content="#04060C">
+  <meta property="og:title" content="Sofaro – Media Player · AZ Apps Labs">
+  <meta property="og:description" content="Live TV with programme guide, movies, series and recordings from your own playlist, on your TV and your phone.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-mode="app" data-icon="../../assets/apps/sofaro/icon.webp">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../"><img src="../../assets/img/logo.svg" alt="" width="30" height="30"><span>AZ Apps <small>Labs</small></span></a>
+      <nav class="nav" aria-label="Main">
+        <a class="hide-sm" href="../../#apps">Apps</a>
+        <a class="hide-sm" href="../../#about">About</a>
+        <a class="lang" href="../../de/apps/sofaro/" hreflang="de" lang="de" data-setlang="de" aria-label="Deutsche Version">DE</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="app-hero">
+      <div class="wrap">
+        <div>
+          <div class="title"><img src="../../assets/apps/sofaro/icon.webp" alt="" width="64" height="64"><span class="pill soon"><span class="dot"></span>Coming soon</span></div>
+          <span class="mono">Video player</span>
+          <h1>Sofaro</h1>
+          <p class="tagline">Your playlist. Your sofa. One player for TV and phone.</p>
+          <p class="lead">Sofaro is a player for your own IPTV playlist: live TV with programme guide, movies, series and recordings, on your TV and on your phone in one app. On the phone you can watch yourself or manage your TV comfortably instead of typing with the remote.</p>
+          <div class="platforms"><span class="chip">Android phone</span><span class="chip">Android TV / Google TV</span></div>
+          <div class="stores">
+          <span class="btn disabled" aria-disabled="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="currentColor" stroke="none"/></svg><span class="two"><span class="sub">Coming soon to</span>Google Play</span></span>
+          </div>
+          <p class="price">Free · Sofaro Pro as a one-time purchase for €5</p>
+        </div>
+        <div class="spacer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="block solid top" id="screens">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Screenshots</span><h2>A look inside</h2></div>
+        <div class="gallery-tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="g-phone">Phone</button><button role="tab" aria-selected="false" aria-controls="g-tv">TV</button></div>
+        <div class="gallery portrait" id="g-phone" role="tabpanel">
+          <button type="button" aria-label="Enlarge screenshot 1"><img src="../../assets/apps/sofaro/phone/en/01-playlists.webp" alt="Sofaro – Phone 1" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 2"><img src="../../assets/apps/sofaro/phone/en/02-live-tv.webp" alt="Sofaro – Phone 2" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 3"><img src="../../assets/apps/sofaro/phone/en/03-zapping.webp" alt="Sofaro – Phone 3" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 4"><img src="../../assets/apps/sofaro/phone/en/04-movies-series.webp" alt="Sofaro – Phone 4" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 5"><img src="../../assets/apps/sofaro/phone/en/05-recordings.webp" alt="Sofaro – Phone 5" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 6"><img src="../../assets/apps/sofaro/phone/en/06-manage-tv.webp" alt="Sofaro – Phone 6" loading="lazy"></button>
+        </div>
+        <div class="gallery landscape" id="g-tv" role="tabpanel" hidden>
+          <button type="button" aria-label="Enlarge screenshot 1"><img src="../../assets/apps/sofaro/tv/en/01-home.webp" alt="Sofaro – TV 1" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 2"><img src="../../assets/apps/sofaro/tv/en/02-live-tv.webp" alt="Sofaro – TV 2" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 3"><img src="../../assets/apps/sofaro/tv/en/03-player.webp" alt="Sofaro – TV 3" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 4"><img src="../../assets/apps/sofaro/tv/en/04-movies.webp" alt="Sofaro – TV 4" loading="lazy"></button>
+          <button type="button" aria-label="Enlarge screenshot 5"><img src="../../assets/apps/sofaro/tv/en/05-manage.webp" alt="Sofaro – TV 5" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+    <section class="block solid" id="features">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Features</span><h2>What Sofaro does</h2></div>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6"/><rect x="17" y="8" width="5" height="12" rx="1.5"/></svg></div>
+            
+            <h3>One app for TV and phone</h3>
+            <p>On the TV an interface made for the remote, on the phone a touch interface of its own. The first time on the phone you choose: “Watch on phone” or “Connect to TV”.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M9 2l3 3 3-3"/></svg></div>
+            
+            <h3>Live TV with programme guide</h3>
+            <p>Channel lists by category, search, favourites, current and upcoming programmes, fast zapping and recently watched channels. On the TV you can pause and rewind live TV (timeshift).</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/></svg></div>
+            
+            <h3>Movies and series</h3>
+            <p>Sorted by category, series by season and episode, “continue watching” and watched marks. The app remembers where you stopped.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></div>
+            <span class="tag">Pro</span>
+            <h3>Recordings</h3>
+            <p>Record instantly, schedule from the programme guide or repeat as a series, with adjustable start and end padding. Recordings are saved on your device.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><rect x="12" y="11" width="7" height="6" rx="1" fill="currentColor"/></svg></div>
+            
+            <h3>Picture-in-picture on the phone</h3>
+            <p>The video keeps playing in a small window while you use other apps.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="8" r="2"/><path d="M10 14h4M10 17h4"/></svg></div>
+            
+            <h3>Manage your TV from your phone</h3>
+            <p>The phone finds your TV on your home network and you sign in with the PIN shown on the TV. Then add playlists, sort channels, manage favourites and categories, schedule recordings and change settings. Also possible in a browser on your computer.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></div>
+            
+            <h3>Playlists</h3>
+            <p>M3U/M3U8 by link or file, Xtream login, automatic refresh, EPG link (XMLTV), backup and restore as a file.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block solid">
+      <div class="wrap split">
+        <div class="panel reveal">
+          <span class="mono">Privacy</span>
+          <h3>Your data stays with you</h3>
+          <ul class="checks"><li>No account</li><li>No ads</li><li>No tracking, no analytics services</li><li>Playlists, favourites, history, recordings and settings stay on your device</li><li>The app only connects to addresses you enter yourself and, on your home network, to your own TV</li></ul>
+        </div>
+        <div class="panel notice reveal">
+          <span class="mono">Good to know</span>
+          <h3>Player only</h3>
+          <p>Sofaro is a player only and contains no content. We do not offer playlists, channels, movies or series and do not sell subscriptions. You need your own playlist from your provider. Please only use content you have the rights to.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block solid" id="pro">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Pricing</span><h2>Free vs. Pro</h2></div>
+        <div class="reveal" style="overflow-x:auto">
+          <table class="compare">
+            <thead><tr><th></th><th>Free</th><th class="pro">Sofaro Pro<small>one-time €5</small></th></tr></thead>
+            <tbody>
+              <tr><td>Playlists</td><td>1 (live, movies and series together)</td><td class="pro">Unlimited</td></tr>
+              <tr><td>Live TV, movies, series, programme guide, picture-in-picture, manage TV from phone</td><td><span class="yes" role="img" aria-label="included"></span></td><td class="pro"><span class="yes" role="img" aria-label="included"></span></td></tr>
+              <tr><td>Recordings</td><td><span class="no" role="img" aria-label="not included"></span></td><td class="pro"><span class="yes" role="img" aria-label="included"></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">No subscription, no ads. Purchased via Google Play.</p>
+      </div>
+    </section>
+
+    <section class="block solid" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">FAQ</span><h2>Questions and answers</h2></div>
+        <div class="faq">
+          <details class="reveal"><summary>Do I need a subscription with Sofaro?</summary><p>No. The app is free, Pro is a one-time purchase. Your playlist comes from your own provider.</p></details>
+          <details class="reveal"><summary>Which devices?</summary><p>Android phones as well as TVs and boxes with Android TV or Google TV.</p></details>
+          <details class="reveal"><summary>Where is my data stored?</summary><p>Only on your device. There is no account and no cloud.</p></details>
+          <details class="reveal"><summary>Does Pro apply to all my devices?</summary><p>Yes, on all devices with the same Google account.</p></details>
+          <details class="reveal"><summary>How do I connect phone and TV?</summary><p>Open Sofaro on both, choose “Connect to TV” on the phone and enter the PIN shown on the TV. Both devices must be on the same Wi-Fi.</p></details>
+        </div>
+        <p class="small-print">
+          <a href="https://az108.github.io/sofaro/privacy/" rel="noopener">Privacy policy of Sofaro</a> · Support: <a href="mailto:azapps.labs@gmail.com">azapps.labs@gmail.com</a>
+          <br>Demo videos in the screenshots: Big Buck Bunny, Sintel and Tears of Steel (CC BY 3.0) and Elephants Dream (CC BY 2.5), © Blender Foundation, www.blender.org.
+        </p>
+      </div>
+    </section>
+
+    <section class="block solid">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">More apps</span><h2>Also from AZ Apps Labs</h2></div>
+        <div class="app-grid">
+        <a class="app-card reveal " href="../../apps/comet/" style="--c:#9B7BFF;--c2:#3FD4C4">
+          <img class="icon" src="../../assets/apps/comet/icon.webp" alt="" width="76" height="76" loading="lazy">
+          <span class="go" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div>
+            <span class="status">Available</span>
+            <h3>Comet</h3>
+          </div>
+          <p>The calm all-in-one student app: board, timetable, focus timer, flashcards and more, no account needed.</p>
+          <div class="meta"><span class="chip">Windows 10/11</span><span class="chip">Android 8.0+ (phone &amp; tablet)</span></div>
+        </a>
+        <a class="app-card reveal " href="../../apps/deadlineguard/" style="--c:#FFB547;--c2:#FF7A59">
+          <img class="icon" src="../../assets/apps/deadlineguard/icon.svg" alt="" width="76" height="76" loading="lazy">
+          <span class="go" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div>
+            <span class="status">Coming soon</span>
+            <h3>DeadlineGuard</h3>
+          </div>
+          <p>Cancellation deadlines for contracts and return, warranty and guarantee periods for purchases, in one offline app.</p>
+          <div class="meta"><span class="chip">Android</span></div>
+        </a>
+        </div>
+      </div>
+    </section>
+  <dialog class="lightbox" aria-label="Screenshots"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="../../"><img src="../../assets/img/logo.svg" alt="" width="30" height="30"><span>AZ Apps <small>Labs</small></span></a>
+        <p class="copy">© 2026 AZ Apps Labs · Aniruddh Zaveri</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="../../apps/sofaro/">Sofaro</a>
+        <a href="../../apps/comet/">Comet</a>
+        <a href="../../apps/deadlineguard/">DeadlineGuard</a>
+        <a href="mailto:azapps.labs@gmail.com">Contact</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../impressum/">Imprint</a>
+      </nav>
+    </div>
+  </footer>
+  <script type="module" src="../../assets/js/main.js"></script>
+</body>
+</html>

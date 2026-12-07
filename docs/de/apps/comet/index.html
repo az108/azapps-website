@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="de" style="--accent:#9B7BFF;--accent2:#3FD4C4;--glow:#1A1240">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Comet – All-in-One Student App · AZ Apps Labs</title>
+  <meta name="description" content="Die ruhige All-in-one-App fürs Studium: Board, Stundenplan, Fokus-Timer, Karteikarten und mehr, ganz ohne Konto.">
+  <meta name="theme-color" content="#04060C">
+  <meta property="og:title" content="Comet – All-in-One Student App · AZ Apps Labs">
+  <meta property="og:description" content="Die ruhige All-in-one-App fürs Studium: Board, Stundenplan, Fokus-Timer, Karteikarten und mehr, ganz ohne Konto.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../assets/css/site.css">
+</head>
+<body data-mode="app" data-icon="../../../assets/apps/comet/icon.webp">
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../../de/"><img src="../../../assets/img/logo.svg" alt="" width="30" height="30"><span>AZ Apps <small>Labs</small></span></a>
+      <nav class="nav" aria-label="Hauptmenü">
+        <a class="hide-sm" href="../../../de/#apps">Apps</a>
+        <a class="hide-sm" href="../../../de/#about">Über uns</a>
+        <a class="lang" href="../../../apps/comet/" hreflang="en" lang="en" data-setlang="en" aria-label="English version">EN</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="app-hero">
+      <div class="wrap">
+        <div>
+          <div class="title"><img src="../../../assets/apps/comet/icon.webp" alt="" width="64" height="64"><span class="pill"><span class="dot"></span>Verfügbar</span></div>
+          <span class="mono">Bildung / Produktivität</span>
+          <h1>Comet</h1>
+          <p class="tagline">Die ruhige All-in-one-App fürs Studium.</p>
+          <p class="lead">Comet bündelt alles, was man im Semester braucht, an einem Ort, unter einem ruhigen, dunklen Nachthimmel-Design. Statt fünf Apps (To-do, Stundenplan, Pomodoro, Anki, Habit-Tracker) gibt es eine, die offline funktioniert und deine Daten auf deinem Gerät lässt.</p>
+          <div class="platforms"><span class="chip">Windows 10/11</span><span class="chip">Android 8.0+ (Handy &amp; Tablet)</span></div>
+          <div class="stores">
+          <a class="btn primary" href="https://apps.microsoft.com/detail/9N5DDSJ0MSKC" rel="noopener" target="_blank"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg><span class="two"><span class="sub">Laden im</span>Microsoft Store</span></a>
+          <span class="btn disabled" aria-disabled="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="currentColor" stroke="none"/></svg><span class="two"><span class="sub">Bald bei</span>Google Play</span></span>
+          </div>
+          <p class="price">Kostenlos · Comet Pro als Einmalkauf</p>
+        </div>
+        <div class="spacer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="block solid top" id="screens">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Screenshots</span><h2>Ein Blick in die App</h2></div>
+        <div class="gallery-tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="g-desktop">Windows</button><button role="tab" aria-selected="false" aria-controls="g-phone">Android</button></div>
+        <div class="gallery landscape" id="g-desktop" role="tabpanel">
+          <button type="button" aria-label="Screenshot vergrößern 1"><img src="../../../assets/apps/comet/desktop/de/01-today.webp" alt="Comet – Windows 1" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 2"><img src="../../../assets/apps/comet/desktop/de/02-board.webp" alt="Comet – Windows 2" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 3"><img src="../../../assets/apps/comet/desktop/de/03-timetable.webp" alt="Comet – Windows 3" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 4"><img src="../../../assets/apps/comet/desktop/de/04-focus.webp" alt="Comet – Windows 4" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 5"><img src="../../../assets/apps/comet/desktop/de/05-flashcards.webp" alt="Comet – Windows 5" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 6"><img src="../../../assets/apps/comet/desktop/de/06-habits.webp" alt="Comet – Windows 6" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 7"><img src="../../../assets/apps/comet/desktop/de/07-sync.webp" alt="Comet – Windows 7" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 8"><img src="../../../assets/apps/comet/desktop/de/08-desk.webp" alt="Comet – Windows 8" loading="lazy"></button>
+        </div>
+        <div class="gallery portrait" id="g-phone" role="tabpanel" hidden>
+          <button type="button" aria-label="Screenshot vergrößern 1"><img src="../../../assets/apps/comet/phone/de/01-today.webp" alt="Comet – Android 1" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 2"><img src="../../../assets/apps/comet/phone/de/02-board.webp" alt="Comet – Android 2" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 3"><img src="../../../assets/apps/comet/phone/de/03-timetable.webp" alt="Comet – Android 3" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 4"><img src="../../../assets/apps/comet/phone/de/04-focus.webp" alt="Comet – Android 4" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 5"><img src="../../../assets/apps/comet/phone/de/05-flashcards.webp" alt="Comet – Android 5" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 6"><img src="../../../assets/apps/comet/phone/de/06-habits.webp" alt="Comet – Android 6" loading="lazy"></button>
+          <button type="button" aria-label="Screenshot vergrößern 7"><img src="../../../assets/apps/comet/phone/de/07-sync.webp" alt="Comet – Android 7" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+    <section class="block solid" id="features">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Funktionen</span><h2>Was Comet kann</h2></div>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg></div>
+            
+            <h3>Board</h3>
+            <p>Wochen-Board (Backlog, In Arbeit, Erledigt). Unerledigtes wandert automatisch in die nächste Woche. Wiederkehrende Aufgaben, Fälligkeiten, Prioritäten.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+            
+            <h3>Stundenplan</h3>
+            <p>Vorlesungen nach Wochen. „Heute“ zählt bis zur nächsten Vorlesung runter und zeigt, wann man losmuss, inkl. Wetter (Deutscher Wetterdienst über Bright Sky).</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div>
+            
+            <h3>Fokus-Timer</h3>
+            <p>Ruhiger Pomodoro-Timer mit Hintergrundklängen und Statistik, wie viel man heute/diese Woche gelernt hat.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="14" height="16" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/></svg></div>
+            
+            <h3>Karteikarten</h3>
+            <p>Anki-Stapel (.apkg) samt Lernfortschritt importieren, Spaced Repetition mit vier Knöpfen (Nochmal, Schwer, Gut, Leicht). Bilder und Lückentexte werden unterstützt.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-3 2-4 2-7 1 1 2 2 3 4 1-3 0-5 0-8z"/></svg></div>
+            
+            <h3>Gewohnheiten</h3>
+            <p>Tägliche Check-ins, Serien (Streaks) und eine Jahres-Heatmap.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-2 11H5L3 9zM8 9l4-6 4 6"/></svg></div>
+            
+            <h3>Vorräte, Preise, Pendeln</h3>
+            <p>Kühlschrank-Vorräte mit Ablaufdatum, Preisliste für geplante Käufe, Pendel-Planer zur Uni.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M5 9v11M19 9v11M9 9v5h6V9"/><rect x="8" y="3" width="8" height="6" rx="1"/></svg></div>
+            <span class="tag">Nur Windows</span>
+            <h3>Desk für jedes Fach</h3>
+            <p>Vorlesungs-Tracker, Notizen mit Formeln (Markdown + LaTeX), PDFs und Probeklausuren pro Fach, Countdown bis zur Prüfung und Vorbereitungsstand. Dazu ein optionaler 3D-Nachthimmel.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4M4 13a8 8 0 0 0 14.5 4"/><path d="M5 3v4h4M19 21v-4h-4"/></svg></div>
+            
+            <h3>WLAN-Sync</h3>
+            <p>Android-Handy und Windows-PC synchronisieren direkt über das eigene WLAN, Ende-zu-Ende-verschlüsselt, ohne Server oder Cloud. Dazu Backups als .comet-Datei.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block solid">
+      <div class="wrap split">
+        <div class="panel reveal">
+          <span class="mono">Datenschutz</span>
+          <h3>Deine Daten bleiben deine</h3>
+          <ul class="checks"><li>Alles bleibt auf dem Gerät</li><li>Kein Konto, keine Cloud</li><li>Keine Werbung, kein Tracking, keine Analyse</li><li>Der Sync läuft nur zwischen den eigenen Geräten im lokalen Netzwerk</li></ul>
+        </div>
+        <div class="panel notice reveal">
+          <span class="mono">Gut zu wissen</span>
+          <h3>Keine KI enthalten</h3>
+          <p>Comet enthält keine eingebaute KI. Wer möchte, kann optional einen eigenen Anbieter verbinden (eigener Anthropic- oder Gemini-API-Schlüssel, unter Windows auch LM Studio), auf eigene Kosten. Ohne das funktioniert Comet vollständig.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block solid" id="pro">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Preise</span><h2>Kostenlos vs. Pro</h2></div>
+        <div class="reveal" style="overflow-x:auto">
+          <table class="compare">
+            <thead><tr><th></th><th>Kostenlos</th><th class="pro">Comet Pro<small>einmalig 9,99 € unter Windows · 4,99 € unter Android</small></th></tr></thead>
+            <tbody>
+              <tr><td>Offene To-dos</td><td>5</td><td class="pro">Unbegrenzt</td></tr>
+              <tr><td>Fokus-Timer</td><td>25/5 min</td><td class="pro">Eigene Längen</td></tr>
+              <tr><td>Stundenplan</td><td>Mo–Fr</td><td class="pro">Inkl. Wochenendansicht</td></tr>
+              <tr><td>Gewohnheiten</td><td>1</td><td class="pro">Unbegrenzt</td></tr>
+              <tr><td>Kartenstapel</td><td>1</td><td class="pro">Unbegrenzt</td></tr>
+              <tr><td>Vorräte und Preise</td><td>je 5 Einträge</td><td class="pro">Unbegrenzt</td></tr>
+              <tr><td>Synchronisierte Geräte</td><td>1</td><td class="pro">Unbegrenzt</td></tr>
+              <tr><td>Desks (Windows)</td><td>1</td><td class="pro">Unbegrenzt</td></tr>
+              <tr><td>Wiederholungsaufgaben aus Vorlesungen</td><td><span class="no" role="img" aria-label="nicht enthalten"></span></td><td class="pro"><span class="yes" role="img" aria-label="enthalten"></span></td></tr>
+              <tr><td>.comet-Backup-Export</td><td><span class="no" role="img" aria-label="nicht enthalten"></span></td><td class="pro"><span class="yes" role="img" aria-label="enthalten"></span></td></tr>
+              <tr><td>3D-Nachthimmel (Android)</td><td><span class="no" role="img" aria-label="nicht enthalten"></span></td><td class="pro"><span class="yes" role="img" aria-label="enthalten"></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Einmalkauf im jeweiligen Store, kein Abo. Was du angelegt hast, wird in der kostenlosen Version nie gelöscht oder versteckt.</p>
+      </div>
+    </section>
+
+    <section class="block solid" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">FAQ</span><h2>Fragen und Antworten</h2></div>
+        <div class="faq">
+          <details class="reveal"><summary>Brauche ich ein Konto?</summary><p>Nein.</p></details>
+          <details class="reveal"><summary>Gibt es ein Abo?</summary><p>Nein. Comet Pro ist ein Einmalkauf.</p></details>
+          <details class="reveal"><summary>Funktioniert es offline?</summary><p>Ja, bis auf Wetter, Pendeln und die optionale KI.</p></details>
+          <details class="reveal"><summary>Wie synchronisiere ich Handy und PC?</summary><p>Über das gleiche WLAN koppeln.</p></details>
+          <details class="reveal"><summary>Ist Comet eine KI-App?</summary><p>Nein. Comet enthält keine eingebaute KI. Optional kannst du einen eigenen Anbieter mit eigenem API-Schlüssel verbinden.</p></details>
+        </div>
+        <p class="small-print">
+          <a href="https://az108.github.io/comet-privacy/" rel="noopener">Datenschutzerklärung von Comet</a> · Support: <a href="mailto:azapps.labs@gmail.com">azapps.labs@gmail.com</a>
+          
+        </p>
+      </div>
+    </section>
+
+    <section class="block solid">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="mono">Weitere Apps</span><h2>Auch von AZ Apps Labs</h2></div>
+        <div class="app-grid">
+        <a class="app-card reveal " href="../../../de/apps/sofaro/" style="--c:#14E0C8;--c2:#0FA3B1">
+          <img class="icon" src="../../../assets/apps/sofaro/icon.webp" alt="" width="76" height="76" loading="lazy">
+          <span class="go" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div>
+            <span class="status">Bald verfügbar</span>
+            <h3>Sofaro</h3>
+          </div>
+          <p>Live TV mit Programmführer, Filme, Serien und Aufnahmen aus deiner eigenen Playlist, auf dem Fernseher und auf dem Handy.</p>
+          <div class="meta"><span class="chip">Android-Handy</span><span class="chip">Android TV / Google TV</span></div>
+        </a>
+        <a class="app-card reveal " href="../../../de/apps/deadlineguard/" style="--c:#FFB547;--c2:#FF7A59">
+          <img class="icon" src="../../../assets/apps/deadlineguard/icon.svg" alt="" width="76" height="76" loading="lazy">
+          <span class="go" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div>
+            <span class="status">Bald verfügbar</span>
+            <h3>DeadlineGuard</h3>
+          </div>
+          <p>Kündigungsfristen von Verträgen und Rückgabe-, Gewährleistungs- und Garantiefristen von Käufen, in einer Offline-App.</p>
+          <div class="meta"><span class="chip">Android</span></div>
+        </a>
+        </div>
+      </div>
+    </section>
+  <dialog class="lightbox" aria-label="Screenshots"><button type="button" aria-label="Schließen">×</button><img alt=""></dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="../../../de/"><img src="../../../assets/img/logo.svg" alt="" width="30" height="30"><span>AZ Apps <small>Labs</small></span></a>
+        <p class="copy">© 2026 AZ Apps Labs · Aniruddh Zaveri</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="../../../de/apps/sofaro/">Sofaro</a>
+        <a href="../../../de/apps/comet/">Comet</a>
+        <a href="../../../de/apps/deadlineguard/">DeadlineGuard</a>
+        <a href="mailto:azapps.labs@gmail.com">Kontakt</a>
+        <a href="../../../de/datenschutz/">Datenschutz</a>
+        <a href="../../../impressum/">Impressum</a>
+      </nav>
+    </div>
+  </footer>
+  <script type="module" src="../../../assets/js/main.js"></script>
+</body>
+</html>
