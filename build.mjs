@@ -59,7 +59,7 @@ const I = {
 const icon = (n, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || ''}</svg>`;
 
 // ---------- layout ----------
-function page({ lang, path, title, description, body, mode, iconUrl, theme, altPath, extraHead = '', base = '' }) {
+function page({ lang, path, title, description, body, mode, iconUrl, theme, altPath, langAnchors = false, extraHead = '', base = '' }) {
   const r = to => relTo(path, to);
   const t = ui[lang];
   const otherLang = lang === 'en' ? 'de' : 'en';
@@ -95,7 +95,10 @@ function page({ lang, path, title, description, body, mode, iconUrl, theme, altP
       <nav class="nav" aria-label="${t.navLabel}">
         <a class="hide-sm" href="${r(paths.home(lang))}#apps">${t.navApps}</a>
         <a class="hide-sm" href="${r(paths.home(lang))}#about">${t.navAbout}</a>
-        ${altPath ? `<a class="lang" href="${r(altPath)}" hreflang="${otherLang}" lang="${otherLang}" data-setlang="${otherLang}" aria-label="${t.switchLabel}">${otherLang.toUpperCase()}</a>` : ''}
+        <div class="lang-toggle" role="group" aria-label="Sprache / Language">${['de', 'en'].map(l => {
+          const href = langAnchors ? `#${l}` : (l === lang ? r(path) : r(altPath || paths.home(l))) || "./";
+          return `<a href="${href}" hreflang="${l}" lang="${l}"${langAnchors ? '' : ` data-setlang="${l}"`}${l === lang && !langAnchors ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`;
+        }).join('')}</div>
       </nav>
     </div>
   </header>
@@ -372,7 +375,7 @@ ${html}
       </div>
     </section>`;
   return page({ lang: deFirst ? 'de' : 'en', path, title: `${app.name} – Privacy Policy / Datenschutzerklärung · AZ Apps Labs`,
-    description: `Privacy policy of ${app.name} · Datenschutzerklärung von ${app.name}`, body });
+    description: `Privacy policy of ${app.name} · Datenschutzerklärung von ${app.name}`, body, langAnchors: true });
 }
 
 // ---------- write ----------

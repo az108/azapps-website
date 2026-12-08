@@ -265,3 +265,7 @@ dialog.lightbox button { position: fixed; top: 18px; right: 18px; width: 44px; h
 .legal .summary { padding: 18px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--glass); margin: 18px 0; }
 .legal .summary ul { margin: 6px 0 0; padding-left: 20px; }
 .legal h1.pp-title { font-size: clamp(28px, 3.6vw, 42px); line-height: 1.15; }
+.lang-toggle { display: inline-flex; margin-left: 6px; padding: 3px; border: 1px solid var(--line2); border-radius: 999px; background: var(--glass); }
+.nav .lang-toggle a { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; padding: 5px 10px; color: var(--muted); }
+.nav .lang-toggle a[aria-current] { color: #04060C; background: var(--text); }
+.nav .lang-toggle a[aria-current]:hover { color: #04060C; background: var(--text); }
