@@ -8,8 +8,8 @@ export const site = {
   year: 2026,
   // Fill in once the domain exists, e.g. 'https://azappslabs.com' and 'azappslabs.com'.
   // Then run `node build.mjs` again: canonical links and a CNAME file for GitHub Pages are added.
-  url: '',
-  domain: '',
+  url: 'https://azappslabs.com',
+  domain: 'azappslabs.com',
 };
 
 export const ui = {

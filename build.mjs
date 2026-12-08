@@ -57,7 +57,7 @@ const I = {
 const icon = (n, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || ''}</svg>`;
 
 // ---------- layout ----------
-function page({ lang, path, title, description, body, mode, iconUrl, theme, altPath, extraHead = '' }) {
+function page({ lang, path, title, description, body, mode, iconUrl, theme, altPath, extraHead = '', base = '' }) {
   const r = to => relTo(path, to);
   const t = ui[lang];
   const otherLang = lang === 'en' ? 'de' : 'en';
@@ -71,7 +71,7 @@ function page({ lang, path, title, description, body, mode, iconUrl, theme, altP
   return `<!doctype html>
 <html lang="${lang}"${style}>
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8">${base ? `\n  <base href="${base}">` : ''}
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
@@ -370,6 +370,14 @@ for (const lang of LANGS) {
 write(paths.imprint(), legalPage('de', 'imprint'));
 writeFileSync(join(OUT, '.nojekyll'), '');
 if (site.domain) writeFileSync(join(OUT, 'CNAME'), site.domain + '\n');
-writeFileSync(join(OUT, '404.html'), page({ lang: 'en', path: '', title: 'Not found · AZ Apps Labs', description: 'Page not found',
+writeFileSync(join(OUT, '404.html'), page({ lang: 'en', path: '', base: site.domain ? '/' : '', title: 'Not found · AZ Apps Labs', description: 'Page not found',
   body: `<section class="legal"><div class="wrap"><h1>Page not found</h1><p>This page does not exist. <a href="./">Back to the start page</a> · <a href="./de/">Zur Startseite</a></p></div></section>` }));
+if (site.url) {
+  const base = site.url.replace(/\/$/, '');
+  const urls = [];
+  for (const lang of LANGS) { urls.push(paths.home(lang)); apps.forEach(a => urls.push(paths.app(lang, a.slug))); urls.push(paths.privacy(lang)); }
+  urls.push(paths.imprint());
+  writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${base}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+  writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
+}
 console.log('Done.');
