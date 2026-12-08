@@ -171,8 +171,8 @@ export const apps = [
     notice: {
       title: { en: 'No built-in AI', de: 'Keine KI enthalten' },
       text: {
-        en: 'Comet contains no built-in AI. If you want, you can connect your own provider (your own Anthropic or Gemini API key, on Windows also LM Studio) at your own cost. Without it, Comet works completely.',
-        de: 'Comet enthält keine eingebaute KI. Wer möchte, kann optional einen eigenen Anbieter verbinden (eigener Anthropic- oder Gemini-API-Schlüssel, unter Windows auch LM Studio), auf eigene Kosten. Ohne das funktioniert Comet vollständig.',
+        en: 'Comet contains no built-in AI. If you want, you can connect your own provider (your own Anthropic or Gemini API key, on Windows also LM Studio) at your own cost. Comet also works fully without it.',
+        de: 'Comet enthält keine eingebaute KI. Wer möchte, kann optional einen eigenen Anbieter verbinden (eigener Anthropic- oder Gemini-API-Schlüssel, unter Windows auch LM Studio), auf eigene Kosten. Ohne das funktioniert Comet auch vollständig.',
       },
     },
     compare: {
