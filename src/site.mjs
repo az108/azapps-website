@@ -1,7 +1,7 @@
 // General texts, contact data and legal pages of the AZ Apps Labs website.
 
 export const site = {
-  owner: 'Aniruddh Zaveri',
+  owner: 'Aniruddh Sunil Zaveri',
   email: 'azapps.labs@gmail.com',
   phone: '+49 179 3719038',
   address: ['Schubertstraße 1', '84034 Landshut', 'Deutschland'],
@@ -46,7 +46,7 @@ export const ui = {
       ],
       aboutLabel: 'About', aboutTitle: 'A small app studio from Landshut.',
       aboutText: [
-        'AZ Apps Labs is the app studio of Aniruddh Zaveri in Landshut, Germany.',
+        'AZ Apps Labs is the app studio of Aniruddh Sunil Zaveri in Landshut, Germany.',
         'Each app starts with a problem from everyday life: watching TV comfortably, getting through the semester, keeping track of deadlines. The goal is always the same: an app that is calm, clear and respects your privacy.',
       ],
       contactTitle: 'Questions or feedback?', contactText: 'Write an email. Every message is read.',
@@ -85,7 +85,7 @@ export const ui = {
       ],
       aboutLabel: 'Über uns', aboutTitle: 'Ein kleines App-Studio aus Landshut.',
       aboutText: [
-        'AZ Apps Labs ist das App-Studio von Aniruddh Zaveri in Landshut.',
+        'AZ Apps Labs ist das App-Studio von Aniruddh Sunil Zaveri in Landshut.',
         'Jede App beginnt mit einem Problem aus dem Alltag: bequem fernsehen, das Semester organisieren, Fristen im Blick behalten. Das Ziel ist immer dasselbe: eine App, die ruhig und klar ist und deine Privatsphäre respektiert.',
       ],
       contactTitle: 'Fragen oder Feedback?', contactText: 'Schreib eine E-Mail. Jede Nachricht wird gelesen.',

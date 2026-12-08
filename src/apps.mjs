@@ -95,7 +95,7 @@ export const apps = [
       { q: { en: 'How do I connect phone and TV?', de: 'Wie verbinde ich Handy und Fernseher?' },
         a: { en: 'Open Sofaro on both, choose “Connect to TV” on the phone and enter the PIN shown on the TV. Both devices must be on the same Wi-Fi.', de: 'Sofaro auf beiden öffnen, am Handy „Mit TV verbinden“ wählen und die PIN eingeben, die der Fernseher anzeigt. Beide Geräte müssen im selben WLAN sein.' } },
     ],
-    privacyUrl: 'https://az108.github.io/sofaro/privacy/',
+    privacyUrl: 'https://azappslabs.com/apps/sofaro/privacy/',
     credits: {
       en: 'Demo videos in the screenshots: Big Buck Bunny, Sintel and Tears of Steel (CC BY 3.0) and Elephants Dream (CC BY 2.5), © Blender Foundation, www.blender.org.',
       de: 'Demo-Videos in den Screenshots: Big Buck Bunny, Sintel und Tears of Steel (CC BY 3.0) sowie Elephants Dream (CC BY 2.5), © Blender Foundation, www.blender.org.',
@@ -204,7 +204,7 @@ export const apps = [
       { q: { en: 'Is Comet an AI app?', de: 'Ist Comet eine KI-App?' },
         a: { en: 'No. Comet has no built-in AI. You can optionally connect your own provider with your own API key.', de: 'Nein. Comet enthält keine eingebaute KI. Optional kannst du einen eigenen Anbieter mit eigenem API-Schlüssel verbinden.' } },
     ],
-    privacyUrl: 'https://az108.github.io/comet-privacy/',
+    privacyUrl: 'https://azappslabs.com/apps/comet/privacy/',
   },
 
   {
@@ -288,6 +288,6 @@ export const apps = [
              de: 'Online-Käufe kann man 14 Tage widerrufen. Die gesetzliche Gewährleistung gilt 2 Jahre gegenüber dem Verkäufer. Eine Garantie ist freiwillig, meist vom Hersteller. DeadlineGuard zeigt alle drei getrennt an.' } },
       { q: { en: 'Is there a subscription?', de: 'Gibt es ein Abo?' }, a: { en: 'No. Pro is a one-time purchase.', de: 'Nein. Pro ist ein Einmalkauf.' } },
     ],
-    privacyUrl: null,
+    privacyUrl: 'https://azappslabs.com/apps/deadlineguard/privacy/',
   },
 ];

@@ -1,7 +1,7 @@
 // Builds the static AZ Apps Labs website into ./docs
 // Usage: node build.mjs
 // Texts of the apps live in src/apps.mjs, general texts in src/site.mjs.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { apps } from './src/apps.mjs';
@@ -19,7 +19,9 @@ const paths = {
   app: (l, s) => `${prefix(l)}apps/${s}/`,
   privacy: l => (l === 'en' ? 'privacy/' : 'de/datenschutz/'),
   imprint: () => 'impressum/',
+  appPrivacy: s => `apps/${s}/privacy/`,
 };
+const hasAppPrivacy = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${s}.html`));
 const depthOf = p => p.split('/').filter(Boolean).length;
 const relTo = (from, to) => '../'.repeat(depthOf(from)) + to;
 
@@ -317,7 +319,7 @@ ${galleries}
           ${app.faq.map(f => `<details class="reveal"><summary>${esc(L(f.q))}</summary><p>${esc(L(f.a))}</p></details>`).join('\n          ')}
         </div>
         <p class="small-print">
-          ${app.privacyUrl ? `<a href="${esc(app.privacyUrl)}" rel="noopener">${t.appPrivacy(app.name)}</a> · ` : ''}${t.support}: <a href="mailto:${site.email}">${site.email}</a>
+          ${hasAppPrivacy(app.slug) ? `<a href="${relTo(path, paths.appPrivacy(app.slug))}">${t.appPrivacy(app.name)}</a> · ` : app.privacyUrl ? `<a href="${esc(app.privacyUrl)}" rel="noopener">${t.appPrivacy(app.name)}</a> · ` : ''}${t.support}: <a href="mailto:${site.email}">${site.email}</a>
           ${app.credits ? `<br>${esc(L(app.credits))}` : ''}
         </p>
       </div>
@@ -354,6 +356,25 @@ ${L.html}
   return page({ lang, path, title: `${L.title} · AZ Apps Labs`, description: L.title, body, altPath: alt });
 }
 
+
+// ---------- per-app privacy policies (bilingual, one URL per app for the stores) ----------
+function appPrivacyPage(app) {
+  const path = paths.appPrivacy(app.slug);
+  const html = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${app.slug}.html`), 'utf8');
+  const deFirst = html.indexOf('id="de"') < html.indexOf('id="en"');
+  const links = deFirst ? '<a href="#de">Deutsch</a> · <a href="#en">English</a>' : '<a href="#en">English</a> · <a href="#de">Deutsch</a>';
+  const body = `
+    <section class="legal">
+      <div class="wrap">
+        <h1 class="pp-title">${esc(app.name)} – ${deFirst ? 'Datenschutzerklärung / Privacy Policy' : 'Privacy Policy / Datenschutzerklärung'}</h1>
+        <p class="legal-nav">${links} · <a href="${relTo(path, paths.app(deFirst ? 'de' : 'en', app.slug))}">${esc(app.name)}</a></p>
+${html}
+      </div>
+    </section>`;
+  return page({ lang: deFirst ? 'de' : 'en', path, title: `${app.name} – Privacy Policy / Datenschutzerklärung · AZ Apps Labs`,
+    description: `Privacy policy of ${app.name} · Datenschutzerklärung von ${app.name}`, body });
+}
+
 // ---------- write ----------
 function write(path, html) {
   const file = join(OUT, path, 'index.html');
@@ -368,6 +389,7 @@ for (const lang of LANGS) {
   write(paths.privacy(lang), legalPage(lang, 'privacy'));
 }
 write(paths.imprint(), legalPage('de', 'imprint'));
+for (const a of apps) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
 writeFileSync(join(OUT, '.nojekyll'), '');
 if (site.domain) writeFileSync(join(OUT, 'CNAME'), site.domain + '\n');
 writeFileSync(join(OUT, '404.html'), page({ lang: 'en', path: '', base: site.domain ? '/' : '', title: 'Not found · AZ Apps Labs', description: 'Page not found',
@@ -377,6 +399,7 @@ if (site.url) {
   const urls = [];
   for (const lang of LANGS) { urls.push(paths.home(lang)); apps.forEach(a => urls.push(paths.app(lang, a.slug))); urls.push(paths.privacy(lang)); }
   urls.push(paths.imprint());
+  apps.forEach(a => { if (hasAppPrivacy(a.slug)) urls.push(paths.appPrivacy(a.slug)); });
   writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${base}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
   writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
 }
