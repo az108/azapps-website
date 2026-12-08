@@ -119,7 +119,7 @@ function footer(lang, path, extra = '') {
     <div class="wrap">
       <div>
         <a class="brand" href="${r(paths.home(lang))}"><img src="${r('assets/img/logo.svg')}" alt="" width="30" height="30"><span>AZ Apps <small>Labs</small></span></a>
-        <p class="copy">© ${site.year} AZ Apps Labs · ${site.owner}</p>
+        <p class="copy">© ${site.year} AZ Apps Labs · ${site.displayName}</p>
       </div>
       <nav aria-label="Footer">
         ${apps.map(a => `<a href="${r(paths.app(lang, a.slug))}">${a.name}</a>`).join('\n        ')}
