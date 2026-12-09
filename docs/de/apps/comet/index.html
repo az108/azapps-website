@@ -55,8 +55,8 @@
     <section class="block solid top" id="screens">
       <div class="wrap">
         <div class="section-head reveal"><span class="mono">Screenshots</span><h2>Ein Blick in die App</h2></div>
-        <div class="gallery-tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="g-desktop">Windows</button><button role="tab" aria-selected="false" aria-controls="g-phone">Android</button></div>
-        <div class="gallery landscape" id="g-desktop" role="tabpanel">
+        <div class="gallery-tabs" role="tablist"><button role="tab" id="t-desktop" aria-selected="true" tabindex="0" aria-controls="g-desktop">Windows</button><button role="tab" id="t-phone" aria-selected="false" tabindex="-1" aria-controls="g-phone">Android</button></div>
+        <div class="gallery landscape" id="g-desktop" role="tabpanel" aria-labelledby="t-desktop">
           <button type="button" aria-label="Screenshot vergrößern 1"><img src="../../../assets/apps/comet/desktop/de/01-today.webp" alt="Comet – Windows 1" loading="lazy"></button>
           <button type="button" aria-label="Screenshot vergrößern 2"><img src="../../../assets/apps/comet/desktop/de/02-board.webp" alt="Comet – Windows 2" loading="lazy"></button>
           <button type="button" aria-label="Screenshot vergrößern 3"><img src="../../../assets/apps/comet/desktop/de/03-timetable.webp" alt="Comet – Windows 3" loading="lazy"></button>
@@ -66,7 +66,7 @@
           <button type="button" aria-label="Screenshot vergrößern 7"><img src="../../../assets/apps/comet/desktop/de/07-sync.webp" alt="Comet – Windows 7" loading="lazy"></button>
           <button type="button" aria-label="Screenshot vergrößern 8"><img src="../../../assets/apps/comet/desktop/de/08-desk.webp" alt="Comet – Windows 8" loading="lazy"></button>
         </div>
-        <div class="gallery portrait" id="g-phone" role="tabpanel" hidden>
+        <div class="gallery portrait" id="g-phone" role="tabpanel" aria-labelledby="t-phone" hidden>
           <button type="button" aria-label="Screenshot vergrößern 1"><img src="../../../assets/apps/comet/phone/de/01-today.webp" alt="Comet – Android 1" loading="lazy"></button>
           <button type="button" aria-label="Screenshot vergrößern 2"><img src="../../../assets/apps/comet/phone/de/02-board.webp" alt="Comet – Android 2" loading="lazy"></button>
           <button type="button" aria-label="Screenshot vergrößern 3"><img src="../../../assets/apps/comet/phone/de/03-timetable.webp" alt="Comet – Android 3" loading="lazy"></button>
@@ -151,9 +151,9 @@
     <section class="block solid" id="pro">
       <div class="wrap">
         <div class="section-head reveal"><span class="mono">Preise</span><h2>Kostenlos vs. Pro</h2></div>
-        <div class="reveal" style="overflow-x:auto">
+        <div class="reveal table-scroll" tabindex="0" role="region" aria-label="Kostenlos vs. Pro">
           <table class="compare">
-            <thead><tr><th></th><th>Kostenlos</th><th class="pro">Comet Pro<small>einmalig 9,99 € unter Windows · 4,99 € unter Android</small></th></tr></thead>
+            <thead><tr><th scope="col"><span class="sr-only">Funktion</span></th><th scope="col">Kostenlos</th><th scope="col" class="pro">Comet Pro<small>einmalig 9,99 € unter Windows · 4,99 € unter Android</small></th></tr></thead>
             <tbody>
               <tr><td>Offene To-dos</td><td>5</td><td class="pro">Unbegrenzt</td></tr>
               <tr><td>Fokus-Timer</td><td>25/5 min</td><td class="pro">Eigene Längen</td></tr>

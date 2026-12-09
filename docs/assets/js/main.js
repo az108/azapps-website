@@ -77,13 +77,22 @@ if (!reduce && matchMedia('(hover: hover)').matches) {
 // gallery tabs
 document.querySelectorAll('.gallery-tabs').forEach(tabs => {
   const buttons = [...tabs.querySelectorAll('button')];
-  buttons.forEach(b => b.addEventListener('click', () => {
-    buttons.forEach(x => {
-      const on = x === b;
-      x.setAttribute('aria-selected', on);
-      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  const select = b => buttons.forEach(x => {
+    const on = x === b;
+    x.setAttribute('aria-selected', on);
+    x.tabIndex = on ? 0 : -1;
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  });
+  buttons.forEach((b, i) => {
+    b.addEventListener('click', () => select(b));
+    b.addEventListener('keydown', e => {
+      const n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!n) return;
+      e.preventDefault();
+      const next = buttons[(i + n + buttons.length) % buttons.length];
+      select(next); next.focus();
     });
-  }));
+  });
 });
 
 // lightbox for screenshots

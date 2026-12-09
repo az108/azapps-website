@@ -244,8 +244,8 @@ function appPage(app, lang) {
     <section class="block solid top" id="screens">
       <div class="wrap">
         <div class="section-head reveal"><span class="mono">${t.screens}</span><h2>${t.screensTitle}</h2></div>
-        ${app.galleries.length > 1 ? `<div class="gallery-tabs" role="tablist">${app.galleries.map((g, i) => `<button role="tab" aria-selected="${i === 0}" aria-controls="g-${g.id}">${esc(L(g.label))}</button>`).join('')}</div>` : ''}
-        ${app.galleries.map((g, i) => `<div class="gallery ${g.kind}" id="g-${g.id}" role="tabpanel"${i ? ' hidden' : ''}>
+        ${app.galleries.length > 1 ? `<div class="gallery-tabs" role="tablist">${app.galleries.map((g, i) => `<button role="tab" id="t-${g.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="g-${g.id}">${esc(L(g.label))}</button>`).join('')}</div>` : ''}
+        ${app.galleries.map((g, i) => `<div class="gallery ${g.kind}" id="g-${g.id}" role="tabpanel"${app.galleries.length > 1 ? ` aria-labelledby="t-${g.id}"` : ''}${i ? ' hidden' : ''}>
           ${g.images.map((src, k) => `<button type="button" aria-label="${t.enlarge} ${k + 1}"><img src="${r(src.replace('{lang}', lang))}" alt="${esc(app.name)} – ${esc(L(g.label))} ${k + 1}" loading="lazy"></button>`).join('\n          ')}
         </div>`).join('\n        ')}
       </div>
@@ -303,9 +303,9 @@ ${galleries}
     <section class="block solid" id="pro">
       <div class="wrap">
         <div class="section-head reveal"><span class="mono">${t.pricing}</span><h2>${t.compareTitle}</h2></div>
-        <div class="reveal" style="overflow-x:auto">
+        <div class="reveal table-scroll" tabindex="0" role="region" aria-label="${t.compareTitle}">
           <table class="compare">
-            <thead><tr><th></th><th>${t.free}</th><th class="pro">${esc(app.compare.proName)}<small>${esc(L(app.compare.proPrice))}</small></th></tr></thead>
+            <thead><tr><th scope="col"><span class="sr-only">${lang === 'de' ? 'Funktion' : 'Feature'}</span></th><th scope="col">${t.free}</th><th scope="col" class="pro">${esc(app.compare.proName)}<small>${esc(L(app.compare.proPrice))}</small></th></tr></thead>
             <tbody>
               ${app.compare.rows.map(row => `<tr><td>${esc(L(row.label))}</td><td>${cell(row.free)}</td><td class="pro">${cell(row.pro)}</td></tr>`).join('\n              ')}
             </tbody>

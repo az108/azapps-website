@@ -54,8 +54,8 @@
     <section class="block solid top" id="screens">
       <div class="wrap">
         <div class="section-head reveal"><span class="mono">Screenshots</span><h2>A look inside</h2></div>
-        <div class="gallery-tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="g-phone">Phone</button><button role="tab" aria-selected="false" aria-controls="g-tv">TV</button></div>
-        <div class="gallery portrait" id="g-phone" role="tabpanel">
+        <div class="gallery-tabs" role="tablist"><button role="tab" id="t-phone" aria-selected="true" tabindex="0" aria-controls="g-phone">Phone</button><button role="tab" id="t-tv" aria-selected="false" tabindex="-1" aria-controls="g-tv">TV</button></div>
+        <div class="gallery portrait" id="g-phone" role="tabpanel" aria-labelledby="t-phone">
           <button type="button" aria-label="Enlarge screenshot 1"><img src="../../assets/apps/sofaro/phone/en/01-playlists.webp" alt="Sofaro – Phone 1" loading="lazy"></button>
           <button type="button" aria-label="Enlarge screenshot 2"><img src="../../assets/apps/sofaro/phone/en/02-live-tv.webp" alt="Sofaro – Phone 2" loading="lazy"></button>
           <button type="button" aria-label="Enlarge screenshot 3"><img src="../../assets/apps/sofaro/phone/en/03-zapping.webp" alt="Sofaro – Phone 3" loading="lazy"></button>
@@ -63,7 +63,7 @@
           <button type="button" aria-label="Enlarge screenshot 5"><img src="../../assets/apps/sofaro/phone/en/05-recordings.webp" alt="Sofaro – Phone 5" loading="lazy"></button>
           <button type="button" aria-label="Enlarge screenshot 6"><img src="../../assets/apps/sofaro/phone/en/06-manage-tv.webp" alt="Sofaro – Phone 6" loading="lazy"></button>
         </div>
-        <div class="gallery landscape" id="g-tv" role="tabpanel" hidden>
+        <div class="gallery landscape" id="g-tv" role="tabpanel" aria-labelledby="t-tv" hidden>
           <button type="button" aria-label="Enlarge screenshot 1"><img src="../../assets/apps/sofaro/tv/en/01-home.webp" alt="Sofaro – TV 1" loading="lazy"></button>
           <button type="button" aria-label="Enlarge screenshot 2"><img src="../../assets/apps/sofaro/tv/en/02-live-tv.webp" alt="Sofaro – TV 2" loading="lazy"></button>
           <button type="button" aria-label="Enlarge screenshot 3"><img src="../../assets/apps/sofaro/tv/en/03-player.webp" alt="Sofaro – TV 3" loading="lazy"></button>
@@ -140,9 +140,9 @@
     <section class="block solid" id="pro">
       <div class="wrap">
         <div class="section-head reveal"><span class="mono">Pricing</span><h2>Free vs. Pro</h2></div>
-        <div class="reveal" style="overflow-x:auto">
+        <div class="reveal table-scroll" tabindex="0" role="region" aria-label="Free vs. Pro">
           <table class="compare">
-            <thead><tr><th></th><th>Free</th><th class="pro">Sofaro Pro<small>one-time €5</small></th></tr></thead>
+            <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col" class="pro">Sofaro Pro<small>one-time €5</small></th></tr></thead>
             <tbody>
               <tr><td>Playlists</td><td>1 (live, movies and series together)</td><td class="pro">Unlimited</td></tr>
               <tr><td>Live TV, movies, series, programme guide, picture-in-picture, manage TV from phone</td><td><span class="yes" role="img" aria-label="included"></span></td><td class="pro"><span class="yes" role="img" aria-label="included"></span></td></tr>
