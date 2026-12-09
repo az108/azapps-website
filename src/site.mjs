@@ -96,8 +96,9 @@ export const ui = {
 
 const addr = site.address.join('<br>');
 const appLinks = `<ul>
-          <li>Sofaro: <a href="https://az108.github.io/sofaro/privacy/">az108.github.io/sofaro/privacy/</a></li>
-          <li>Comet: <a href="https://az108.github.io/comet-privacy/">az108.github.io/comet-privacy/</a></li>
+          <li>Sofaro: <a href="https://azappslabs.com/apps/sofaro/privacy/">azappslabs.com/apps/sofaro/privacy/</a></li>
+          <li>Comet: <a href="https://azappslabs.com/apps/comet/privacy/">azappslabs.com/apps/comet/privacy/</a></li>
+          <li>DeadlineGuard: <a href="https://azappslabs.com/apps/deadlineguard/privacy/">azappslabs.com/apps/deadlineguard/privacy/</a></li>
         </ul>`;
 
 export const legal = {
