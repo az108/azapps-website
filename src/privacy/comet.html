@@ -1,13 +1,13 @@
 <section lang="en" id="en">
 <h2>English</h2>
-<p><strong>Last updated:</strong> 8.12.2026</p>
+<p><strong>Last updated:</strong> 10.12.2026</p>
 <p>This policy covers the Comet app for Android and Windows ("Comet", "the app").</p>
 <h3>Who is responsible</h3>
 <p class="addr">Aniruddh Sunil Zaveri – AZ Apps Labs<br>
 Schubertstraße 1, 84034 Landshut, Germany<br>
 Email: azapps.labs@gmail.com</p>
 <h3>The short version</h3>
-<p>Comet has no account, no cloud, no ads and no analytics of its own. What you put into Comet stays on your device. We, the makers of Comet, receive none of your data.</p>
+<p>Comet has no account, no cloud, no ads and no analytics of its own. What you put into Comet stays on your device, unless you connect a service of your own (an AI provider or Microsoft To Do, see below). We, the makers of Comet, receive none of your data.</p>
 <h3>Data on your device</h3>
 <p>Your tasks, timetable, focus sessions, habits, flashcards, notes, files, fridge and price entries and settings are stored only on your device, in the app's own storage. Photos you take or pick for a flashcard or a fridge item, and codes you scan, are processed on the device. Reminders are local notifications scheduled on the device.</p>
 <p>On Android, if you have turned on Android's own device backup, Android may include Comet's data in your personal Google backup; your API keys and the device's sync identity are excluded from it. Backup files (.comet) are only created when you export one yourself, and you decide where they go.</p>
@@ -18,33 +18,38 @@ Email: azapps.labs@gmail.com</p>
 <p>Google's code-scanner component (ML Kit), used only when you pair with a PC, sends diagnostics and usage metrics to Google (such as device and app information, a per-installation identifier, events, errors and performance). The code it reads is processed on the device; none of your Comet data is sent with it.</p>
 <h3>AI features (only with your own provider)</h3>
 <p>Comet contains no built-in AI. AI features work only after you connect a provider yourself: your own Anthropic or Google Gemini API key, or LM Studio running on your own PC (Windows). Only when you use an AI feature does Comet send the text needed for that request (for example the note or card you asked about) directly from your device to the provider you chose, with your key. That provider's privacy policy applies to that request, and any cost is billed to you by the provider. Your API key is stored only on your device.</p>
+<h3>Microsoft To Do (optional, Comet Pro)</h3>
+<p>To-do sync is off until you turn it on in Settings → To-do sync and sign in with your Microsoft account (a personal, work or school account). The sign-in happens on Microsoft's own page in your browser; Comet never sees your password. Comet then keeps the sign-in (a refresh token) on your device only: encrypted on Windows, and on Android in the app's private storage, which is excluded from Android's device backup.</p>
+<p>While it is on, Comet syncs your Board's open tasks with a list called "Comet" in your Microsoft To Do: the title, the due date, the note, whether a task is done, and for a recurring task its repeat rule. This data goes directly from your device to Microsoft (Microsoft Graph) and is then also stored by Microsoft in your Microsoft account, under Microsoft's privacy statement; Microsoft makes it available on your other devices with To Do. Comet reads only that list back, plus your account name to show who is signed in. We receive none of it.</p>
+<p>You can turn it off or sign out at any time in the same place; Comet then stops syncing and forgets the sign-in on your device. Tasks already in your To Do list stay there until you delete them in To Do. You can also remove Comet's access in your Microsoft account settings.</p>
 <h3>Weather</h3>
 <p>To show the weather next to your next lecture, Comet sends only the coordinates of the place you set and the date to Bright Sky (api.brightsky.dev), a free public service for weather data from the Deutscher Wetterdienst (DWD). No other data from Comet is sent with it.</p>
-<h3>Calendars (Windows)</h3>
-<p>If you subscribe to a calendar link, Comet downloads that calendar from the address you entered. Nothing is uploaded.</p>
+<h3>Calendars</h3>
+<p>On Windows, if you subscribe to a calendar link, Comet downloads that calendar from the address you entered. Nothing is uploaded.</p>
+<p>On Android, if you allow calendar access, Comet reads the calendars on your phone (for example Samsung Calendar, Google Calendar or Outlook) only to show their events on Today and in the Timetable. It only reads them, never changes them, and sends nothing from them anywhere. Which calendars you hide in Comet is remembered on the phone only. You can withdraw the permission at any time in Android's settings.</p>
 <h3>Internet requests</h3>
-<p>Like any internet request, the services Comet talks to (Bright Sky, calendar hosts you add, the AI provider you set up, Google Play / Microsoft Store) see your device's IP address.</p>
+<p>Like any internet request, the services Comet talks to (Bright Sky, calendar hosts you add, the AI provider you set up, Microsoft if you turn on To Do sync, Google Play / Microsoft Store) see your device's IP address.</p>
 <h3>Purchases</h3>
 <p>Comet Pro is bought through Google Play (Android) or the Microsoft Store (Windows). The payment is handled entirely by Google or Microsoft under their privacy policies. Comet only asks the store on your device whether this account owns Comet Pro; we receive no payment or personal details.</p>
 <h3>No analytics, no ads, no accounts</h3>
-<p>Apart from the diagnostics Google's code scanner sends to Google (see above), Comet contains no analytics or tracking, no advertising and no third-party SDKs that collect data. There is no Comet account.</p>
+<p>Apart from the diagnostics Google's code scanner sends to Google (see above), Comet contains no analytics or tracking, no advertising and no third-party SDKs that collect data. There is no Comet account; the Microsoft sign-in for To Do sync is optional and belongs to your own Microsoft account.</p>
 <h3>Children</h3>
 <p>Comet is not directed at children under 13, and we collect no data from anyone.</p>
 <h3>Your rights</h3>
-<p>Because we do not receive or store your personal data, there is nothing for us to access, correct or delete. You can delete all of Comet's data at any time by uninstalling the app or clearing its storage. For questions, contact azapps.labs@gmail.com. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+<p>Because we do not receive or store your personal data, there is nothing for us to access, correct or delete. For data you sync to Microsoft To Do, Microsoft is responsible; you can manage or delete it in your Microsoft account. You can delete all of Comet's data at any time by uninstalling the app or clearing its storage. For questions, contact azapps.labs@gmail.com. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
 <h3>Changes</h3>
 <p>If this policy changes, the new version is published at this address with a new date.</p>
 </section>
 <section lang="de" id="de">
 <h2>Deutsch</h2>
-<p><strong>Stand:</strong> 8.12.2026</p>
+<p><strong>Stand:</strong> 10.12.2026</p>
 <p>Diese Erklärung gilt für die App Comet für Android und Windows („Comet“, „die App“).</p>
 <h3>Verantwortlich</h3>
 <p class="addr">Aniruddh Sunil Zaveri – AZ Apps Labs<br>
 Schubertstraße 1, 84034 Landshut, Deutschland<br>
 E-Mail: azapps.labs@gmail.com</p>
 <h3>Kurz gesagt</h3>
-<p>Comet hat kein Konto, keine Cloud, keine Werbung und keine eigene Analyse. Was du in Comet einträgst, bleibt auf deinem Gerät. Wir, die Macher von Comet, erhalten keine deiner Daten.</p>
+<p>Comet hat kein Konto, keine Cloud, keine Werbung und keine eigene Analyse. Was du in Comet einträgst, bleibt auf deinem Gerät, außer du verbindest selbst einen eigenen Dienst (einen KI-Anbieter oder Microsoft To Do, siehe unten). Wir, die Macher von Comet, erhalten keine deiner Daten.</p>
 <h3>Daten auf deinem Gerät</h3>
 <p>Deine Aufgaben, dein Stundenplan, Fokus-Sitzungen, Gewohnheiten, Karteikarten, Notizen, Dateien, Vorräte- und Preiseinträge und Einstellungen werden nur auf deinem Gerät gespeichert, im eigenen Speicher der App. Fotos, die du für eine Karteikarte oder einen Vorrat aufnimmst oder auswählst, und Codes, die du scannst, werden auf dem Gerät verarbeitet. Erinnerungen sind lokale Benachrichtigungen, die auf dem Gerät geplant werden.</p>
 <p>Unter Android gilt: Wenn du Androids eigene Gerätesicherung eingeschaltet hast, kann Android die Daten von Comet in deine persönliche Google-Sicherung aufnehmen; deine API-Schlüssel und die Sync-Kennung des Geräts sind davon ausgenommen. Sicherungsdateien (.comet) entstehen nur, wenn du selbst eine exportierst, und du entscheidest, wohin sie gehen.</p>
@@ -55,20 +60,25 @@ E-Mail: azapps.labs@gmail.com</p>
 <p>Googles Code-Scanner-Komponente (ML Kit), die nur beim Koppeln mit einem PC benutzt wird, sendet Diagnose- und Nutzungsdaten an Google (etwa Geräte- und App-Informationen, eine Kennung pro Installation, Ereignisse, Fehler und Leistungsdaten). Der gelesene Code wird auf dem Gerät verarbeitet; keine deiner Comet-Daten werden mitgesendet.</p>
 <h3>KI-Funktionen (nur mit deinem eigenen Anbieter)</h3>
 <p>Comet hat keine eingebaute KI. KI-Funktionen gibt es erst, wenn du selbst einen Anbieter verbindest: deinen eigenen API-Schlüssel von Anthropic oder Google Gemini oder LM Studio auf deinem eigenen PC (Windows). Nur wenn du eine KI-Funktion nutzt, sendet Comet den dafür nötigen Text (zum Beispiel die Notiz oder Karte, nach der du fragst) direkt von deinem Gerät an den Anbieter, den du gewählt hast, mit deinem Schlüssel. Für diese Anfrage gilt die Datenschutzerklärung dieses Anbieters, und etwaige Kosten stellt dir der Anbieter in Rechnung. Dein API-Schlüssel wird nur auf deinem Gerät gespeichert.</p>
+<h3>Microsoft To Do (optional, Comet Pro)</h3>
+<p>Der To-do-Sync ist aus, bis du ihn unter Einstellungen → To-do-Sync einschaltest und dich mit deinem Microsoft-Konto anmeldest (privat, Arbeit oder Schule/Uni). Die Anmeldung geschieht auf Microsofts eigener Seite in deinem Browser; Comet sieht dein Passwort nie. Comet speichert die Anmeldung danach (ein Aktualisierungstoken) nur auf deinem Gerät: unter Windows verschlüsselt, unter Android im privaten Speicher der App, der von Androids Gerätesicherung ausgenommen ist.</p>
+<p>Solange er eingeschaltet ist, synchronisiert Comet die offenen Aufgaben deines Boards mit einer Liste namens „Comet“ in deinem Microsoft To Do: Titel, Fälligkeitsdatum, Notiz, ob eine Aufgabe erledigt ist, und bei wiederkehrenden Aufgaben die Wiederholungsregel. Diese Daten gehen direkt von deinem Gerät an Microsoft (Microsoft Graph) und werden dann auch bei Microsoft in deinem Microsoft-Konto gespeichert, nach der Datenschutzerklärung von Microsoft; Microsoft stellt sie auf deinen anderen Geräten mit To Do bereit. Comet liest nur diese Liste zurück, dazu deinen Kontonamen, um anzuzeigen, wer angemeldet ist. Wir erhalten nichts davon.</p>
+<p>Du kannst den Sync jederzeit an derselben Stelle ausschalten oder dich abmelden; Comet synchronisiert dann nicht mehr und vergisst die Anmeldung auf deinem Gerät. Aufgaben, die schon in deiner To-Do-Liste sind, bleiben dort, bis du sie in To Do löschst. Du kannst Comet den Zugriff auch in den Einstellungen deines Microsoft-Kontos entziehen.</p>
 <h3>Wetter</h3>
 <p>Um das Wetter neben deiner nächsten Vorlesung zu zeigen, sendet Comet nur die Koordinaten des Ortes, den du eingestellt hast, und das Datum an Bright Sky (api.brightsky.dev), einen kostenlosen öffentlichen Dienst für Wetterdaten des Deutschen Wetterdienstes (DWD). Keine weiteren Daten von Comet werden mitgesendet.</p>
-<h3>Kalender (Windows)</h3>
-<p>Wenn du einen Kalender-Link abonnierst, lädt Comet diesen Kalender von der Adresse, die du eingetragen hast. Es wird nichts hochgeladen.</p>
+<h3>Kalender</h3>
+<p>Unter Windows gilt: Wenn du einen Kalender-Link abonnierst, lädt Comet diesen Kalender von der Adresse, die du eingetragen hast. Es wird nichts hochgeladen.</p>
+<p>Unter Android gilt: Wenn du den Zugriff auf deine Kalender erlaubst, liest Comet die Kalender auf deinem Handy (zum Beispiel Samsung Kalender, Google Kalender oder Outlook), nur um ihre Termine unter Heute und im Stundenplan anzuzeigen. Comet liest sie nur, ändert sie nie und sendet nichts daraus irgendwohin. Welche Kalender du in Comet ausblendest, merkt sich nur das Handy. Du kannst die Berechtigung jederzeit in den Android-Einstellungen entziehen.</p>
 <h3>Anfragen ins Internet</h3>
-<p>Wie bei jeder Anfrage ins Internet sehen die Dienste, mit denen Comet spricht (Bright Sky, Kalender-Server, die du hinzufügst, der KI-Anbieter, den du einrichtest, Google Play / Microsoft Store), die IP-Adresse deines Geräts.</p>
+<p>Wie bei jeder Anfrage ins Internet sehen die Dienste, mit denen Comet spricht (Bright Sky, Kalender-Server, die du hinzufügst, der KI-Anbieter, den du einrichtest, Microsoft, wenn du den To-do-Sync einschaltest, Google Play / Microsoft Store), die IP-Adresse deines Geräts.</p>
 <h3>Käufe</h3>
 <p>Comet Pro wird über Google Play (Android) oder den Microsoft Store (Windows) gekauft. Die Zahlung wickeln vollständig Google bzw. Microsoft nach ihren Datenschutzerklärungen ab. Comet fragt nur den Store auf deinem Gerät, ob dieses Konto Comet Pro besitzt; wir erhalten keine Zahlungs- oder persönlichen Daten.</p>
 <h3>Keine Analyse, keine Werbung, keine Konten</h3>
-<p>Abgesehen von den Diagnosedaten, die Googles Code-Scanner an Google sendet (siehe oben), enthält Comet keine Analyse- oder Tracking-Werkzeuge, keine Werbung und keine Drittanbieter-SDKs, die Daten sammeln. Es gibt kein Comet-Konto.</p>
+<p>Abgesehen von den Diagnosedaten, die Googles Code-Scanner an Google sendet (siehe oben), enthält Comet keine Analyse- oder Tracking-Werkzeuge, keine Werbung und keine Drittanbieter-SDKs, die Daten sammeln. Es gibt kein Comet-Konto; die Microsoft-Anmeldung für den To-do-Sync ist freiwillig und gehört zu deinem eigenen Microsoft-Konto.</p>
 <h3>Kinder</h3>
 <p>Comet richtet sich nicht an Kinder unter 13 Jahren, und wir erheben von niemandem Daten.</p>
 <h3>Deine Rechte</h3>
-<p>Da wir keine personenbezogenen Daten von dir erhalten oder speichern, gibt es bei uns nichts einzusehen, zu berichtigen oder zu löschen. Du kannst alle Daten von Comet jederzeit löschen, indem du die App deinstallierst oder ihren Speicher leerst. Bei Fragen schreib an azapps.labs@gmail.com. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+<p>Da wir keine personenbezogenen Daten von dir erhalten oder speichern, gibt es bei uns nichts einzusehen, zu berichtigen oder zu löschen. Für Daten, die du mit Microsoft To Do synchronisierst, ist Microsoft verantwortlich; du kannst sie in deinem Microsoft-Konto verwalten oder löschen. Du kannst alle Daten von Comet jederzeit löschen, indem du die App deinstallierst oder ihren Speicher leerst. Bei Fragen schreib an azapps.labs@gmail.com. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
 <h3>Änderungen</h3>
 <p>Ändert sich diese Erklärung, wird die neue Fassung unter dieser Adresse mit neuem Datum veröffentlicht.</p>
 </section>
