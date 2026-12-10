@@ -3,7 +3,7 @@
 export const site = {
   owner: 'Aniruddh Sunil Zaveri', // legal name: Impressum, Datenschutz
   displayName: 'Aniruddh Zaveri', // homepage, footer
-  email: 'azapps.labs@gmail.com',
+  email: 'kontakt@azappslabs.com',
   phone: '+49 179 3719038',
   address: ['Schubertstraße 1', '84034 Landshut', 'Deutschland'],
   year: 2026,
