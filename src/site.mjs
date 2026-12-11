@@ -1,8 +1,8 @@
 // General texts, contact data and legal pages of the AZ Apps Labs website.
 
 export const site = {
-  owner: 'Aniruddh Sunil Zaveri', // legal name: Impressum, Datenschutz
-  displayName: 'Aniruddh Zaveri', // homepage, footer
+  owner: 'Aniruddh Zaveri',
+  displayName: 'Aniruddh Zaveri',
   email: 'kontakt@azappslabs.com',
   phone: '+49 179 3719038',
   address: ['Schubertstraße 1', '84034 Landshut', 'Deutschland'],
