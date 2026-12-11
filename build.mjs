@@ -20,8 +20,10 @@ const paths = {
   privacy: l => (l === 'en' ? 'privacy/' : 'de/datenschutz/'),
   imprint: () => 'impressum/',
   appPrivacy: s => `apps/${s}/privacy/`,
+  appTerms: s => `apps/${s}/terms/`,
 };
 const hasAppPrivacy = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${s}.html`));
+const hasAppTerms = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'terms', `${s}.html`));
 const depthOf = p => p.split('/').filter(Boolean).length;
 const relTo = (from, to) => '../'.repeat(depthOf(from)) + to;
 
@@ -322,7 +324,7 @@ ${galleries}
           ${app.faq.map(f => `<details class="reveal"><summary>${esc(L(f.q))}</summary><p>${esc(L(f.a))}</p></details>`).join('\n          ')}
         </div>
         <p class="small-print">
-          ${hasAppPrivacy(app.slug) ? `<a href="${relTo(path, paths.appPrivacy(app.slug))}">${t.appPrivacy(app.name)}</a> · ` : app.privacyUrl ? `<a href="${esc(app.privacyUrl)}" rel="noopener">${t.appPrivacy(app.name)}</a> · ` : ''}${t.support}: <a href="mailto:${site.email}">${site.email}</a>
+          ${hasAppPrivacy(app.slug) ? `<a href="${relTo(path, paths.appPrivacy(app.slug))}">${t.appPrivacy(app.name)}</a> · ` : app.privacyUrl ? `<a href="${esc(app.privacyUrl)}" rel="noopener">${t.appPrivacy(app.name)}</a> · ` : ''}${hasAppTerms(app.slug) ? `<a href="${relTo(path, paths.appTerms(app.slug))}">${t.appTerms(app.name)}</a> · ` : ''}${t.support}: <a href="mailto:${site.email}">${site.email}</a>
           ${app.credits ? `<br>${esc(L(app.credits))}` : ''}
         </p>
       </div>
@@ -378,6 +380,22 @@ ${html}
     description: `Privacy policy of ${app.name} · Datenschutzerklärung von ${app.name}`, body, langAnchors: true });
 }
 
+// ---------- per-app licence terms (bilingual, linked from the stores) ----------
+function appTermsPage(app) {
+  const path = paths.appTerms(app.slug);
+  const html = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'terms', `${app.slug}.html`), 'utf8');
+  const body = `
+    <section class="legal">
+      <div class="wrap">
+        <h1 class="pp-title">${esc(app.name)} – Lizenzbedingungen / Licence terms</h1>
+        <p class="legal-nav"><a href="#de">Deutsch</a> · <a href="#en">English</a> · <a href="${relTo(path, paths.app('de', app.slug))}">${esc(app.name)}</a></p>
+${html}
+      </div>
+    </section>`;
+  return page({ lang: 'de', path, title: `${app.name} – Lizenzbedingungen / Licence terms · AZ Apps Labs`,
+    description: `Lizenzbedingungen von ${app.name} · Licence terms of ${app.name}`, body, langAnchors: true });
+}
+
 // ---------- write ----------
 function write(path, html) {
   const file = join(OUT, path, 'index.html');
@@ -393,6 +411,7 @@ for (const lang of LANGS) {
 }
 write(paths.imprint(), legalPage('de', 'imprint'));
 for (const a of apps) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
+for (const a of apps) if (hasAppTerms(a.slug)) write(paths.appTerms(a.slug), appTermsPage(a));
 writeFileSync(join(OUT, '.nojekyll'), '');
 if (site.domain) writeFileSync(join(OUT, 'CNAME'), site.domain + '\n');
 writeFileSync(join(OUT, '404.html'), page({ lang: 'en', path: '', base: site.domain ? '/' : '', title: 'Not found · AZ Apps Labs', description: 'Page not found',
@@ -403,6 +422,7 @@ if (site.url) {
   for (const lang of LANGS) { urls.push(paths.home(lang)); apps.forEach(a => urls.push(paths.app(lang, a.slug))); urls.push(paths.privacy(lang)); }
   urls.push(paths.imprint());
   apps.forEach(a => { if (hasAppPrivacy(a.slug)) urls.push(paths.appPrivacy(a.slug)); });
+  apps.forEach(a => { if (hasAppTerms(a.slug)) urls.push(paths.appTerms(a.slug)); });
   writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${base}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
   writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
 }

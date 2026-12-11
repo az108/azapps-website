@@ -23,7 +23,7 @@ export const ui = {
     features: 'Features', featuresTitle: n => `What ${n} does`,
     good: 'Good to know', pricing: 'Pricing', compareTitle: 'Free vs. Pro', free: 'Free',
     yes: 'included', no: 'not included',
-    faqTitle: 'Questions and answers', appPrivacy: n => `Privacy policy of ${n}`, support: 'Support',
+    faqTitle: 'Questions and answers', appPrivacy: n => `Privacy policy of ${n}`, appTerms: n => `Licence terms of ${n} (Windows)`, support: 'Support',
     moreApps: 'More apps', moreTitle: 'Also from AZ Apps Labs',
     home: {
       metaTitle: 'AZ Apps Labs · Calm apps for everyday life',
@@ -62,7 +62,7 @@ export const ui = {
     features: 'Funktionen', featuresTitle: n => `Was ${n} kann`,
     good: 'Gut zu wissen', pricing: 'Preise', compareTitle: 'Kostenlos vs. Pro', free: 'Kostenlos',
     yes: 'enthalten', no: 'nicht enthalten',
-    faqTitle: 'Fragen und Antworten', appPrivacy: n => `Datenschutzerklärung von ${n}`, support: 'Support',
+    faqTitle: 'Fragen und Antworten', appPrivacy: n => `Datenschutzerklärung von ${n}`, appTerms: n => `Lizenzbedingungen von ${n} (Windows)`, support: 'Support',
     moreApps: 'Weitere Apps', moreTitle: 'Auch von AZ Apps Labs',
     home: {
       metaTitle: 'AZ Apps Labs · Ruhige Apps für den Alltag',
