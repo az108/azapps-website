@@ -12,8 +12,8 @@ export const apps = [
     color2: '#0FA3B1',      // second accent
     glow: '#0E2A35',
     category: { en: 'Video player', de: 'Video-Player' },
-    platforms: { en: ['Android phone', 'Android TV / Google TV'], de: ['Android-Handy', 'Android TV / Google TV'] },
-    status: 'soon',
+    platforms: { en: ['Android phone', 'Android TV / Google TV', 'Windows 10/11'], de: ['Android-Handy', 'Android TV / Google TV', 'Windows 10/11'] },
+    status: 'live',
     tagline: {
       en: 'Your playlist. Your sofa. One player for TV and phone.',
       de: 'Deine Playlist. Dein Sofa. Ein Player für TV und Handy.',
@@ -27,7 +27,8 @@ export const apps = [
       de: 'Sofaro ist ein Player für die eigene IPTV-Playlist: Live-TV mit Programmführer, Filme, Serien und Aufnahmen, auf dem Fernseher und auf dem Handy in einer App. Auf dem Handy kann man selbst schauen oder den Fernseher bequem verwalten, statt mit der Fernbedienung zu tippen.',
     },
     stores: [
-      { store: 'play', url: 'https://play.google.com/store/apps/details?id=labs.azapps.sofaro', live: false },
+      { store: 'play', url: 'https://play.google.com/store/apps/details?id=labs.azapps.sofaro', live: true },
+      { store: 'microsoft', url: 'https://apps.microsoft.com/detail/9NDZLX3V5XZH', live: true },
     ],
     priceLine: { en: 'Free · Sofaro Pro as a one-time purchase for €5', de: 'Kostenlos · Sofaro Pro als Einmalkauf für 5 €' },
     galleries: [
@@ -127,7 +128,7 @@ export const apps = [
     },
     stores: [
       { store: 'microsoft', url: 'https://apps.microsoft.com/detail/9N5DDSJ0MSKC', live: true },
-      { store: 'play', url: null, live: false },
+      { store: 'play', url: 'https://play.google.com/store/apps/details?id=com.comet.student', live: true },
     ],
     priceLine: { en: 'Free · Comet Pro as a one-time purchase', de: 'Kostenlos · Comet Pro als Einmalkauf' },
     galleries: [
@@ -217,7 +218,7 @@ export const apps = [
     glow: '#2A1A08',
     category: { en: 'Productivity / Finance', de: 'Produktivität / Finanzen' },
     platforms: { en: ['Android'], de: ['Android'] },
-    status: 'soon',
+    status: 'live',
     tagline: {
       en: 'Never miss a deadline that costs you money.',
       de: 'Nie wieder eine Frist verpassen, die Geld kostet.',
@@ -231,7 +232,7 @@ export const apps = [
       de: 'DeadlineGuard hat zwei klar getrennte Bereiche. Kündigungen: Du zahlst laufend und willst raus. Garantie: Du hast einmal gekauft und willst dein Recht sichern. Kein Konto, keine Cloud, alles bleibt auf deinem Handy.',
     },
     stores: [
-      { store: 'play', url: null, live: false },
+      { store: 'play', url: 'https://play.google.com/store/apps/details?id=de.azapps.deadlineguard', live: true },
     ],
     priceLine: { en: 'Free · Pro as a one-time purchase', de: 'Kostenlos · Pro als Einmalkauf' },
     galleries: [],
