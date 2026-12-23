@@ -363,9 +363,6 @@ ${L.html}
 
 
 // ---------- per-app privacy policies (bilingual, one URL per app for the stores) ----------
-// Apps in testing: the store needs their policy before they get a page. Move them to src/apps.mjs at launch.
-const inTesting = [{ slug: 'stundenwerk', name: 'Stundenwerk' }];
-
 function appPrivacyPage(app) {
   const path = paths.appPrivacy(app.slug);
   const html = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${app.slug}.html`), 'utf8');
@@ -375,7 +372,7 @@ function appPrivacyPage(app) {
     <section class="legal">
       <div class="wrap">
         <h1 class="pp-title">${esc(app.name)} – ${deFirst ? 'Datenschutzerklärung / Privacy Policy' : 'Privacy Policy / Datenschutzerklärung'}</h1>
-        <p class="legal-nav">${links}${apps.includes(app) ? ` · <a href="${relTo(path, paths.app(deFirst ? 'de' : 'en', app.slug))}">${esc(app.name)}</a>` : ''}</p>
+        <p class="legal-nav">${links} · <a href="${relTo(path, paths.app(deFirst ? 'de' : 'en', app.slug))}">${esc(app.name)}</a></p>
 ${html}
       </div>
     </section>`;
@@ -413,7 +410,7 @@ for (const lang of LANGS) {
   write(paths.privacy(lang), legalPage(lang, 'privacy'));
 }
 write(paths.imprint(), legalPage('de', 'imprint'));
-for (const a of [...apps, ...inTesting]) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
+for (const a of apps) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
 for (const a of apps) if (hasAppTerms(a.slug)) write(paths.appTerms(a.slug), appTermsPage(a));
 writeFileSync(join(OUT, '.nojekyll'), '');
 if (site.domain) writeFileSync(join(OUT, 'CNAME'), site.domain + '\n');

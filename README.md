@@ -37,11 +37,11 @@ cd docs && python3 -m http.server 8000
 
 Store-Link freischalten: beim jeweiligen Store `live: true` setzen und die URL eintragen.
 
-## Veröffentlichen mit GitHub Pages
+## Veröffentlichen
 
-1. Neues Repository auf GitHub anlegen, z. B. `azapps-website`, und diesen Ordner hochladen.
-2. Im Repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, Branch `main`, Ordner **/docs**.
-3. Nach ein bis zwei Minuten ist die Seite unter `https://<github-name>.github.io/azapps-website/` erreichbar.
+Jeder Merge nach `main` geht von selbst live: `.github/workflows/deploy.yml` baut die Seite aus `src/` und veröffentlicht sie auf https://azappslabs.com. Das dauert etwa eine Minute. Pull Requests werden nur gebaut, nicht veröffentlicht.
+
+Die Einstellung dazu steht in **Settings → Pages → Source: GitHub Actions**. Von Hand neu veröffentlichen: **Actions → Deploy website → Run workflow**.
 
 ## Eigene Domain (z. B. bei Namecheap)
 
