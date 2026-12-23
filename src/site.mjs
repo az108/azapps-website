@@ -27,7 +27,7 @@ export const ui = {
     moreApps: 'More apps', moreTitle: 'Also from AZ Apps Labs',
     home: {
       metaTitle: 'AZ Apps Labs · Calm apps for everyday life',
-      metaDescription: 'AZ Apps Labs builds calm apps for Android and Windows: Sofaro, Comet and DeadlineGuard. No account, no tracking, no subscription.',
+      metaDescription: 'AZ Apps Labs builds calm apps for Android and Windows: Sofaro, Comet, DeadlineGuard and Stundenwerk. No account, no tracking, no subscription.',
       storyLabel: 'Introduction',
       steps: [
         { label: 'AZ Apps Labs · Landshut, Germany', title: 'Calm apps for <span class="grad">everyday life.</span>',
@@ -37,8 +37,8 @@ export const ui = {
         { label: '02 · Fair pricing', title: 'No <span class="grad">subscriptions.</span>',
           text: 'Every app is free to use. If you want more, Pro is a one-time purchase.' },
       ],
-      cta: 'See the apps', scroll: 'Scroll', hudLeft: 'Sofaro · Comet · DeadlineGuard',
-      appsLabel: 'The apps', appsTitle: 'Three apps, one idea: calm software.', appsText: 'Choose an app to see what it does, screenshots and prices.',
+      cta: 'See the apps', scroll: 'Scroll', hudLeft: 'Sofaro · Comet · DeadlineGuard · Stundenwerk',
+      appsLabel: 'The apps', appsTitle: 'Four apps, one idea: calm software.', appsText: 'Choose an app to see what it does, screenshots and prices.',
       principlesLabel: 'Principles', principlesTitle: 'What all our apps have in common',
       principles: [
         { icon: 'noacc', title: 'No account', text: 'Open the app and start. There is nothing to sign up for.' },
@@ -66,7 +66,7 @@ export const ui = {
     moreApps: 'Weitere Apps', moreTitle: 'Auch von AZ Apps Labs',
     home: {
       metaTitle: 'AZ Apps Labs · Ruhige Apps für den Alltag',
-      metaDescription: 'AZ Apps Labs entwickelt ruhige Apps für Android und Windows: Sofaro, Comet und DeadlineGuard. Kein Konto, kein Tracking, kein Abo.',
+      metaDescription: 'AZ Apps Labs entwickelt ruhige Apps für Android und Windows: Sofaro, Comet, DeadlineGuard und Stundenwerk. Kein Konto, kein Tracking, kein Abo.',
       storyLabel: 'Einleitung',
       steps: [
         { label: 'AZ Apps Labs · Landshut', title: 'Ruhige Apps für <span class="grad">den Alltag.</span>',
@@ -76,8 +76,8 @@ export const ui = {
         { label: '02 · Faire Preise', title: 'Keine <span class="grad">Abos.</span>',
           text: 'Jede App ist kostenlos nutzbar. Wer mehr will, bekommt Pro als Einmalkauf.' },
       ],
-      cta: 'Zu den Apps', scroll: 'Scrollen', hudLeft: 'Sofaro · Comet · DeadlineGuard',
-      appsLabel: 'Die Apps', appsTitle: 'Drei Apps, eine Idee: ruhige Software.', appsText: 'Wähle eine App, um Funktionen, Screenshots und Preise zu sehen.',
+      cta: 'Zu den Apps', scroll: 'Scrollen', hudLeft: 'Sofaro · Comet · DeadlineGuard · Stundenwerk',
+      appsLabel: 'Die Apps', appsTitle: 'Vier Apps, eine Idee: ruhige Software.', appsText: 'Wähle eine App, um Funktionen, Screenshots und Preise zu sehen.',
       principlesLabel: 'Prinzipien', principlesTitle: 'Was alle unsere Apps gemeinsam haben',
       principles: [
         { icon: 'noacc', title: 'Kein Konto', text: 'App öffnen und loslegen. Es gibt nichts, wofür du dich registrieren musst.' },
@@ -99,6 +99,7 @@ const appLinks = `<ul>
           <li>Sofaro: <a href="https://azappslabs.com/apps/sofaro/privacy/">azappslabs.com/apps/sofaro/privacy/</a></li>
           <li>Comet: <a href="https://azappslabs.com/apps/comet/privacy/">azappslabs.com/apps/comet/privacy/</a></li>
           <li>DeadlineGuard: <a href="https://azappslabs.com/apps/deadlineguard/privacy/">azappslabs.com/apps/deadlineguard/privacy/</a></li>
+          <li>Stundenwerk: <a href="https://azappslabs.com/apps/stundenwerk/privacy/">azappslabs.com/apps/stundenwerk/privacy/</a></li>
         </ul>`;
 
 export const legal = {

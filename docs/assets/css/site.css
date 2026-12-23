@@ -118,6 +118,8 @@ section.block { padding: 96px 0; position: relative; }
 
 /* ---------- App cards ---------- */
 .app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 20px; }
+/* Four apps: two rows of two instead of one left alone. */
+@media (min-width: 981px) { .app-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
 .app-card { --c: var(--accent); --c2: var(--accent2); position: relative; display: flex; flex-direction: column; gap: 18px; padding: 28px; min-height: 340px;
   border-radius: var(--radius); text-decoration: none; overflow: hidden; isolation: isolate;
   background: linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.015));
