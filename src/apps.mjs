@@ -63,8 +63,8 @@ export const apps = [
     privacy: {
       title: { en: 'Your data stays with you', de: 'Deine Daten bleiben bei dir' },
       points: {
-        en: ['No account', 'No ads', 'No tracking, no analytics services', 'Playlists, favourites, history, recordings and settings stay on your device', 'The app only connects to addresses you enter yourself and, on your home network, to your own TV'],
-        de: ['Kein Konto', 'Keine Werbung', 'Kein Tracking, keine Analyse-Dienste', 'Playlists, Favoriten, Verlauf, Aufnahmen und Einstellungen bleiben auf dem Gerät', 'Die App verbindet sich nur mit Adressen, die du selbst einträgst, und im Heimnetz mit deinem eigenen Fernseher'],
+        en: ['No account', 'No ads', 'No tracking, no analytics services', 'Playlists, favourites, history, recordings and settings stay on your device', 'The app only connects to addresses you enter yourself, to your own TV on your home network and, only if you use a Pro code, to our service that unlocks it'],
+        de: ['Kein Konto', 'Keine Werbung', 'Kein Tracking, keine Analyse-Dienste', 'Playlists, Favoriten, Verlauf, Aufnahmen und Einstellungen bleiben auf dem Gerät', 'Die App verbindet sich nur mit Adressen, die du selbst einträgst, im Heimnetz mit deinem eigenen Fernseher und, nur wenn du einen Pro-Code nutzt, mit unserem Dienst für die Freischaltung'],
       },
     },
     notice: {
@@ -82,17 +82,17 @@ export const apps = [
         { label: { en: 'Live TV, movies, series, programme guide, picture-in-picture, manage TV from phone', de: 'Live TV, Filme, Serien, EPG, Bild-im-Bild, TV vom Handy verwalten' }, free: true, pro: true },
         { label: { en: 'Recordings', de: 'Aufnahmen' }, free: false, pro: true },
       ],
-      note: { en: 'No subscription, no ads. Purchased via Google Play.', de: 'Kein Abo, keine Werbung. Gekauft wird über Google Play.' },
+      note: { en: 'No subscription, no ads. Purchased via Google Play or the Microsoft Store.', de: 'Kein Abo, keine Werbung. Gekauft wird über Google Play oder den Microsoft Store.' },
     },
     faq: [
       { q: { en: 'Do I need a subscription with Sofaro?', de: 'Brauche ich ein Abo bei Sofaro?' },
         a: { en: 'No. The app is free, Pro is a one-time purchase. Your playlist comes from your own provider.', de: 'Nein. Die App ist kostenlos, Pro ist ein Einmalkauf. Die Playlist kommt von deinem eigenen Anbieter.' } },
       { q: { en: 'Which devices?', de: 'Welche Geräte?' },
-        a: { en: 'Android phones as well as TVs and boxes with Android TV or Google TV.', de: 'Android-Handys sowie Fernseher und Boxen mit Android TV oder Google TV.' } },
+        a: { en: 'Android phones, TVs and boxes with Android TV or Google TV, and PCs with Windows 10 or 11.', de: 'Android-Handys, Fernseher und Boxen mit Android TV oder Google TV sowie PCs mit Windows 10 oder 11.' } },
       { q: { en: 'Where is my data stored?', de: 'Wo liegen meine Daten?' },
         a: { en: 'Only on your device. There is no account and no cloud.', de: 'Nur auf deinem Gerät. Es gibt kein Konto und keine Cloud.' } },
       { q: { en: 'Does Pro apply to all my devices?', de: 'Gilt Pro auf allen meinen Geräten?' },
-        a: { en: 'Yes, on all devices with the same Google account.', de: 'Ja, auf allen Geräten mit demselben Google-Konto.' } },
+        a: { en: 'Yes, on all devices with the same Google account or, on Windows, the same Microsoft account. From version 1.2.0, a Pro code also unlocks the other system: a purchase on Android covers one Windows PC, a purchase on Windows covers up to two Android devices.', de: 'Ja, auf allen Geräten mit demselben Google-Konto oder unter Windows mit demselben Microsoft-Konto. Ab Version 1.2.0 schaltest du mit einem Pro-Code auch das andere System frei: Ein Kauf auf Android gilt für einen Windows-PC, ein Kauf auf Windows für bis zu zwei Android-Geräte.' } },
       { q: { en: 'How do I connect phone and TV?', de: 'Wie verbinde ich Handy und Fernseher?' },
         a: { en: 'Open Sofaro on both, choose “Connect to TV” on the phone and enter the PIN shown on the TV. Both devices must be on the same Wi-Fi.', de: 'Sofaro auf beiden öffnen, am Handy „Mit TV verbinden“ wählen und die PIN eingeben, die der Fernseher anzeigt. Beide Geräte müssen im selben WLAN sein.' } },
     ],
