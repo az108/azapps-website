@@ -260,7 +260,7 @@ function appPage(app, lang) {
         <div>
           <div class="title"><img src="${r(app.icon)}" alt="" width="64" height="64"><span class="pill${app.status === 'live' ? '' : ' soon'}"><span class="dot"></span>${statusLabel(app, lang)}</span></div>
           <span class="mono">${esc(L(app.category))}</span>
-          <h1>${esc(app.name)}</h1>
+          <h1>${esc(typeof app.storeTitle === 'object' ? L(app.storeTitle) : app.name)}</h1>
           <p class="tagline">${esc(L(app.tagline))}</p>
           <p class="lead">${esc(L(app.intro))}</p>
           <div class="platforms">${L(app.platforms).map(p => `<span class="chip">${esc(p)}</span>`).join('')}</div>
@@ -341,7 +341,7 @@ ${galleries}
   <dialog class="lightbox" aria-label="${t.screens}"><button type="button" aria-label="${t.close}">×</button><img alt=""></dialog>`;
 
   return page({
-    lang, path, title: `${app.storeTitle} · AZ Apps Labs`, description: L(app.oneLiner), body,
+    lang, path, title: `${L(app.storeTitle)} · AZ Apps Labs`, description: L(app.oneLiner), body,
     mode: 'app', iconUrl: app.icon, theme: app, altPath: paths.app(lang === 'en' ? 'de' : 'en', app.slug),
   });
 }
