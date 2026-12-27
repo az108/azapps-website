@@ -35,6 +35,8 @@ cd docs && python3 -m http.server 8000
 2. Icon und Screenshots nach `docs/assets/apps/<slug>/` legen (WebP, Handy ca. 720 px breit, Querformat ca. 1280 px).
 3. `node build.mjs` ausführen.
 
+Datenschutzseite vor der App-Seite: Die Stores wollen die Adresse schon beim Einreichen. Dafür genügt `src/privacy/<slug>.html` mit `data-app="Name"` in der ersten `<section>`. Die Seite steht dann unter `/apps/<slug>/privacy/`, aber nichts verlinkt darauf, und in der Sitemap fehlt sie. Mit dem Eintrag in `src/apps.mjs` wird sie eine normale Seite.
+
 Store-Link freischalten: beim jeweiligen Store `live: true` setzen und die URL eintragen.
 
 ## Veröffentlichen

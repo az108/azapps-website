@@ -1,7 +1,7 @@
 // Builds the static AZ Apps Labs website into ./docs
 // Usage: node build.mjs
 // Texts of the apps live in src/apps.mjs, general texts in src/site.mjs.
-import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { apps } from './src/apps.mjs';
@@ -23,6 +23,11 @@ const paths = {
   appTerms: s => `apps/${s}/terms/`,
 };
 const hasAppPrivacy = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${s}.html`));
+/** Privacy policies of apps that have no page yet (no entry in src/apps.mjs): the stores need the address before the release.
+ *  The name stands in the file: <section … data-app="Name">. No page links to them, and the sitemap leaves them out. */
+const privacyOnly = readdirSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy'))
+  .map(f => f.replace(/\.html$/, '')).filter(s => !apps.some(a => a.slug === s))
+  .map(slug => ({ slug, name: /data-app="([^"]+)"/.exec(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${slug}.html`), 'utf8'))?.[1] ?? slug, noPage: true }));
 const hasAppTerms = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'terms', `${s}.html`));
 const depthOf = p => p.split('/').filter(Boolean).length;
 const relTo = (from, to) => '../'.repeat(depthOf(from)) + to;
@@ -372,7 +377,7 @@ function appPrivacyPage(app) {
     <section class="legal">
       <div class="wrap">
         <h1 class="pp-title">${esc(app.name)} – ${deFirst ? 'Datenschutzerklärung / Privacy Policy' : 'Privacy Policy / Datenschutzerklärung'}</h1>
-        <p class="legal-nav">${links} · <a href="${relTo(path, paths.app(deFirst ? 'de' : 'en', app.slug))}">${esc(app.name)}</a></p>
+        <p class="legal-nav">${links}${app.noPage ? '' : ` · <a href="${relTo(path, paths.app(deFirst ? 'de' : 'en', app.slug))}">${esc(app.name)}</a>`}</p>
 ${html}
       </div>
     </section>`;
@@ -410,7 +415,7 @@ for (const lang of LANGS) {
   write(paths.privacy(lang), legalPage(lang, 'privacy'));
 }
 write(paths.imprint(), legalPage('de', 'imprint'));
-for (const a of apps) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
+for (const a of [...apps, ...privacyOnly]) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
 for (const a of apps) if (hasAppTerms(a.slug)) write(paths.appTerms(a.slug), appTermsPage(a));
 writeFileSync(join(OUT, '.nojekyll'), '');
 if (site.domain) writeFileSync(join(OUT, 'CNAME'), site.domain + '\n');
