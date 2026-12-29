@@ -168,8 +168,8 @@ export const apps = [
         text: { en: 'Fridge pantry with expiry dates, a price list for planned purchases and a commute planner to campus.',
                 de: 'Kühlschrank-Vorräte mit Ablaufdatum, Preisliste für geplante Käufe, Pendel-Planer zur Uni.' } },
       { icon: 'sync', title: { en: 'Wi-Fi sync', de: 'WLAN-Sync' },
-        text: { en: 'Your phone, laptop and PC sync directly over your own Wi-Fi, end-to-end encrypted, without a server or cloud. Plus backups as a .comet file.',
-                de: 'Handy, Laptop und PC synchronisieren direkt über das eigene WLAN, Ende-zu-Ende-verschlüsselt, ohne Server oder Cloud. Dazu Backups als .comet-Datei.' } },
+        text: { en: 'Your phone, laptop and PC sync directly over your own Wi-Fi, end-to-end encrypted, without a server or cloud. Backups are free, as a .comet file. A new device gets your entries and files with one code, encrypted, up to 500 MB.',
+                de: 'Handy, Laptop und PC synchronisieren direkt über das eigene WLAN, Ende-zu-Ende-verschlüsselt, ohne Server oder Cloud. Backups als .comet-Datei sind kostenlos. Ein neues Gerät bekommt mit einem Code deine Einträge und Dateien, verschlüsselt, bis 500 MB.' } },
     ],
     privacy: {
       title: { en: 'Your data stays yours', de: 'Deine Daten bleiben deine' },
