@@ -202,7 +202,7 @@ export const apps = [
         { label: { en: 'Sync with Microsoft To Do', de: 'Sync mit Microsoft To Do' }, free: false, pro: true },
         { label: { en: 'More themes', de: 'Weitere Themes' }, free: false, pro: true },
         { label: { en: 'Recurring tasks from lectures', de: 'Wiederholungsaufgaben aus Vorlesungen' }, free: false, pro: true },
-        { label: { en: '.comet backup export', de: '.comet-Backup-Export' }, free: false, pro: true },
+        { label: { en: '.comet backup export', de: '.comet-Backup-Export' }, free: true, pro: true },
         { label: { en: '3D night sky (Android)', de: '3D-Nachthimmel (Android)' }, free: false, pro: true },
       ],
       note: { en: 'One-time purchase, no subscription. From version 1.0.0, a code also unlocks one device on the other system. Whatever you create is never deleted or hidden in the free version.',
