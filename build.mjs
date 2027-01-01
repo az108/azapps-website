@@ -20,6 +20,7 @@ const paths = {
   privacy: l => (l === 'en' ? 'privacy/' : 'de/datenschutz/'),
   imprint: () => 'impressum/',
   appPrivacy: s => `apps/${s}/privacy/`,
+  agreement: (s, version) => `apps/${s}/auftragsverarbeitung-${version}/`,
   appTerms: s => `apps/${s}/terms/`,
 };
 const hasAppPrivacy = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${s}.html`));
@@ -29,6 +30,12 @@ const privacyOnly = readdirSync(join(dirname(fileURLToPath(import.meta.url)), 's
   .map(f => f.replace(/\.html$/, '')).filter(s => !apps.some(a => a.slug === s))
   .map(slug => ({ slug, name: /data-app="([^"]+)"/.exec(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'privacy', `${slug}.html`), 'utf8'))?.[1] ?? slug, noPage: true }));
 const hasAppTerms = s => existsSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'terms', `${s}.html`));
+/** Data processing agreements, one page for each version: an app links to the version that was agreed to, so none is ever changed or removed.
+ *  The file is called <slug>-<version>.html. */
+const agreements = readdirSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'agreements'))
+  .map(f => /^(.+)-(\d+)\.html$/.exec(f)).filter(Boolean).map(([file, slug, version]) => ({ file, version, app: apps.find(a => a.slug === slug) }));
+/** Addresses from before an app was renamed. */
+const moved = { 'apps/stundenwerk/': 'apps/lessonmemo/', 'de/apps/stundenwerk/': 'de/apps/lessonmemo/', 'apps/stundenwerk/privacy/': 'apps/lessonmemo/privacy/' };
 const depthOf = p => p.split('/').filter(Boolean).length;
 const relTo = (from, to) => '../'.repeat(depthOf(from)) + to;
 
@@ -385,6 +392,21 @@ ${html}
     description: `Privacy policy of ${app.name} · Datenschutzerklärung von ${app.name}`, body, langAnchors: true });
 }
 
+// ---------- data processing agreements (bilingual, linked from the apps) ----------
+function agreementPage({ file, app, version }) {
+  const path = paths.agreement(app.slug, version);
+  const title = `${app.name} – Auftragsverarbeitung / Data processing`;
+  const body = `
+    <section class="legal">
+      <div class="wrap">
+        <h1 class="pp-title">${esc(title)}</h1>
+        <p class="legal-nav"><a href="#de">Deutsch</a> · <a href="#en">English</a> · <a href="${relTo(path, paths.appPrivacy(app.slug))}">${esc(app.name)}: Datenschutz / Privacy</a></p>
+${readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src', 'agreements', file), 'utf8')}
+      </div>
+    </section>`;
+  return page({ lang: 'de', path, title: `${title} · AZ Apps Labs`, description: `Vertrag zur Auftragsverarbeitung für ${app.name} · Data processing agreement for ${app.name}`, body, langAnchors: true });
+}
+
 // ---------- per-app licence terms (bilingual, linked from the stores) ----------
 function appTermsPage(app) {
   const path = paths.appTerms(app.slug);
@@ -417,6 +439,8 @@ for (const lang of LANGS) {
 write(paths.imprint(), legalPage('de', 'imprint'));
 for (const a of [...apps, ...privacyOnly]) if (hasAppPrivacy(a.slug)) write(paths.appPrivacy(a.slug), appPrivacyPage(a));
 for (const a of apps) if (hasAppTerms(a.slug)) write(paths.appTerms(a.slug), appTermsPage(a));
+for (const a of agreements) write(paths.agreement(a.app.slug, a.version), agreementPage(a));
+for (const [from, to] of Object.entries(moved)) write(from, `<!doctype html>\n<meta charset="utf-8">\n<title>AZ Apps Labs</title>\n<link rel="canonical" href="/${to}">\n<meta http-equiv="refresh" content="0; url=/${to}">\n<a href="/${to}">azappslabs.com/${to}</a>\n`);
 writeFileSync(join(OUT, '.nojekyll'), '');
 if (site.domain) writeFileSync(join(OUT, 'CNAME'), site.domain + '\n');
 writeFileSync(join(OUT, '404.html'), page({ lang: 'en', path: '', base: site.domain ? '/' : '', title: 'Not found · AZ Apps Labs', description: 'Page not found',
