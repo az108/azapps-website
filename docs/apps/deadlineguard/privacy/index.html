@@ -39,16 +39,16 @@
         <p class="legal-nav"><a href="#de">Deutsch</a> · <a href="#en">English</a> · <a href="../../../de/apps/deadlineguard/">DeadlineGuard</a></p>
 <section id="de" lang="de">
 <h2>Datenschutzerklärung</h2>
-<p class="muted">DeadlineGuard: Abos &amp; Garantie · Stand: 30.12.2026</p>
+<p class="muted">DeadlineGuard: Abos &amp; Garantie · Stand: 01.01.2027</p>
 
 <h3>Kurz gesagt</h3>
 <p><strong>DeadlineGuard funktioniert vollständig offline, ohne Konto und ohne Cloud. Deine Daten bleiben auf deinen Geräten.</strong>
-Eine Verbindung baut die App nur auf, wenn du es möchtest: für den Abgleich zwischen Handy und PC in deinem WLAN oder um Pro mit
+Eine Verbindung baut die App nur auf, wenn du es möchtest: für den Abgleich zwischen deinen Geräten oder um Pro mit
 einem Code auf deinem anderen Gerät freizuschalten.</p>
 <ul>
-  <li>Verträge, Käufe, Termine, Finanzen, Fotos und Absenderdaten bekommen wir nie, auch nicht beim Abgleich.</li>
+  <li>Verträge, Käufe, Termine, Finanzen, Fotos und Absenderdaten können wir nie lesen, auch nicht beim Abgleich.</li>
   <li>Keine Werbung, kein Tracking, keine Analyse und keine Absturzberichte.</li>
-  <li>Nur wenn du einen Pro-Code nutzt, spricht die App mit unserem Dienst. Dabei geht es um deinen Kauf und dein Gerät, nicht um deine Einträge (siehe <a href="#pro-code-de">Pro-Code</a>).</li>
+  <li>Mit unseren Diensten spricht die App nur, wenn du einen <a href="#pro-code-de">Pro-Code</a> nutzt (dabei geht es um deinen Kauf und dein Gerät, nicht um deine Einträge) oder <a href="#unterwegs">„Auch unterwegs abgleichen“</a> einschaltest (dann verschlüsselt, nur deine Geräte können es lesen).</li>
 </ul>
 
 <h3>Verantwortlicher</h3>
@@ -73,8 +73,8 @@ eigenen, verschlüsselten Backups, wenn du eines erstellst. Wir haben darauf kei
   <li><strong>Kamera / Fotos / Dateien:</strong> nur wenn du selbst einen Beleg oder Vertrag fotografierst oder auswählst.</li>
   <li><strong>Fingerabdruck / Gesicht / Geräte-PIN:</strong> nur für die optionale App-Sperre. Die Prüfung übernimmt das Betriebssystem; die App erhält keine biometrischen Daten.</li>
   <li><strong>Start nach dem Neustart:</strong> um Erinnerungen nach einem Neustart des Geräts neu zu planen.</li>
-  <li><strong>Internet:</strong> nur für den Abgleich mit deinem PC im eigenen WLAN und für einen Pro-Code. Nutzt du beides nicht, baut die App keine Verbindung auf.</li>
-  <li><strong>Geräte in der Nähe (ab Android 17):</strong> nur wenn du dein Handy mit deinem PC koppelst, damit die App ihn im WLAN erreicht.</li>
+  <li><strong>Internet:</strong> nur für den Abgleich zwischen deinen Geräten und für einen Pro-Code. Nutzt du beides nicht, baut die App keine Verbindung auf.</li>
+  <li><strong>Geräte in der Nähe (ab Android 17):</strong> nur wenn du deine Geräte koppelst, damit sie sich im WLAN erreichen.</li>
 </ul>
 
 <h3>Kündigung senden</h3>
@@ -87,16 +87,22 @@ es gelten die Datenschutzbestimmungen der gewählten App bzw. des Anbieters.</p>
 unter Windows mit der Texterkennung von Windows. Bilder und erkannter Text werden dafür nicht versendet.
 Die Nutzungsstatistik, die ML Kit sonst an Google senden kann, haben wir in der App abgeschaltet.</p>
 
-<h3 id="sync-de">Abgleich zwischen Handy und PC (optional)</h3>
-<p>Wenn du möchtest, koppelst du dein Handy mit deinem PC. Danach gleichen beide deine Einträge, Fotos, PDFs, Absenderdaten und
-einige Einstellungen ab. Das geschieht direkt zwischen deinen Geräten in deinem eigenen WLAN und Ende-zu-Ende verschlüsselt.
-Es gibt dafür keinen Server, und wir bekommen davon nichts mit.</p>
+<h3 id="sync-de">Abgleich zwischen deinen Geräten (optional)</h3>
+<p>Wenn du möchtest, koppelst du deine Geräte miteinander. Danach gleichen sie deine Einträge, Fotos, PDFs, Absenderdaten und
+einige Einstellungen ab. Das geschieht direkt zwischen deinen Geräten in deinem eigenen WLAN oder Hotspot und Ende-zu-Ende verschlüsselt.
+Solange du „Auch unterwegs abgleichen“ nicht einschaltest (siehe unten), läuft nichts davon über einen Server.</p>
 <ul>
-  <li>Zum Koppeln scannst du einen Code vom PC oder tippst ihn ab. Er gilt einmal und fünf Minuten lang. Den QR-Code liest der Scanner der Google Play-Dienste, die App bekommt nur seinen Inhalt.</li>
-  <li>Beide Geräte merken sich den Namen des anderen Geräts und einen Schlüssel. Der Schlüssel liegt geschützt auf dem Gerät und ist in keinem Backup. Beim Abgleich erfährt der PC vom Handy auch, ob dort Pro aktiv ist.</li>
-  <li>Ohne Kopplung sucht das Handy keinen PC, und der PC nimmt keine Verbindungen an. Nur solange du am PC den Code zum Koppeln anzeigst, wartet er auf dein Handy.</li>
-  <li>Du kannst die Kopplung jederzeit in den Einstellungen aufheben. Die Einträge bleiben dann auf beiden Geräten.</li>
+  <li>Bis Version 2.2.0 gleicht ein PC mit bis zu drei Handys ab. Ab Version 2.3.0 gleichen sich bis zu vier Geräte ab, je zwei direkt miteinander, auch ohne PC.</li>
+  <li>Zum Koppeln zeigt ein Gerät einen Code, und du scannst ihn mit dem anderen oder tippst ihn ab. Er gilt einmal und fünf Minuten lang. Den QR-Code liest der Scanner der Google Play-Dienste, die App bekommt nur seinen Inhalt.</li>
+  <li>Verbundene Geräte merken sich den Namen des anderen Geräts und einen Schlüssel. Der Schlüssel liegt geschützt auf dem Gerät und ist in keinem Backup. Beim Abgleich erfahren sie auch, ob auf dem anderen Gerät Pro aktiv ist.</li>
+  <li>Ab Version 2.3.0 stellen verbundene Geräte einander vor: Name, Schlüssel zum Verbinden und Adresse im WLAN deiner Geräte gehen verschlüsselt von einem zum anderen.</li>
+  <li>Ohne Kopplung sucht die App kein anderes Gerät und nimmt keine Verbindungen an, außer solange du den Code zum Koppeln anzeigst. Ein Handy oder Tablet nimmt Verbindungen nur an, solange die App dort offen ist.</li>
+  <li>Du kannst die Kopplung jederzeit in den Einstellungen aufheben. Die Einträge bleiben dann auf allen Geräten.</li>
 </ul>
+
+<h3 id="unterwegs">Auch unterwegs abgleichen (freiwillig, anfangs aus)</h3>
+<p>Ab Version 2.3.0 kannst du „Auch unterwegs abgleichen“ einschalten. Dann laufen Änderungen über unseren Server unter sync.azappslabs.com, wenn deine Geräte sich im WLAN oder Hotspot nicht erreichen. Sie werden auf deinem Gerät verschlüsselt, den Schlüssel haben nur deine verbundenen Geräte. Wir können die Inhalte nicht lesen. Auf dem Server liegen nur das verschlüsselte Paket, eine zufällig wirkende Kennung der Verbindung, Größe und Zeitpunkt. Wir nutzen das nur, um das Paket an dein anderes Gerät weiterzugeben (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO). Fotos und PDFs laufen nie über den Server.</p>
+<p>Holt das andere Gerät ein Paket ab, wird es gelöscht, sonst nach 30 Tagen. Der Dienst läuft bei Cloudflare, Inc. (USA), die die Daten in unserem Auftrag verarbeitet; gespeichert wird in der EU. Cloudflare erhält deine IP-Adresse. Wir nutzen sie nur, um die Zahl der Anfragen zu begrenzen, und speichern sie nicht. Soweit Cloudflare Daten außerhalb der EU verarbeitet, geschieht das auf Grundlage des EU-US Data Privacy Framework und von Standardvertragsklauseln.</p>
 
 <h3>Datensicherung (Backup)</h3>
 <p>Die automatische Android-Cloud-Sicherung ist für DeadlineGuard abgeschaltet. Ein Backup
@@ -137,7 +143,7 @@ DSGVO) und bewahren sie so lange auf, wie es das Gesetz verlangt.</p>
 </ul>
 
 <h3>Deine Rechte</h3>
-<p>Deine Einträge hast nur du, deshalb können wir dazu weder Auskunft geben noch etwas löschen. Zu den Daten aus Pro-Code und Kaufberichten
+<p>Deine Einträge kannst nur du lesen, deshalb können wir dazu weder Auskunft geben noch etwas löschen. Pakete für „Auch unterwegs abgleichen“ löschen sich von selbst (siehe oben). Zu den Daten aus Pro-Code und Kaufberichten
 hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch.
 Schreib uns dafür an <a href="mailto:kontakt@azappslabs.com">kontakt@azappslabs.com</a>. Du kannst dich auch bei einer
 Datenschutz-Aufsichtsbehörde beschweren.</p>
@@ -151,15 +157,15 @@ Bitte prüfe die Angaben in deinem Vertrag.</p>
 
 <section id="en" lang="en">
 <h2>Privacy policy</h2>
-<p class="muted">DeadlineGuard: Subs &amp; Warranty · Last updated: 30 December 2026</p>
+<p class="muted">DeadlineGuard: Subs &amp; Warranty · Last updated: 1 January 2027</p>
 
 <h3>In short</h3>
 <p><strong>DeadlineGuard works completely offline, without an account and without a cloud. Your data stays on your devices.</strong>
-The app only connects when you want it to: to sync your phone and PC in your own Wi-Fi, or to unlock Pro on your other device with a code.</p>
+The app only connects when you want it to: to sync your devices, or to unlock Pro on your other device with a code.</p>
 <ul>
-  <li>We never receive your contracts, purchases, dates, finances, photos or sender details, not even during a sync.</li>
+  <li>We can never read your contracts, purchases, dates, finances, photos or sender details, not even during a sync.</li>
   <li>No ads, no tracking, no analytics and no crash reports.</li>
-  <li>The app contacts our service only if you use a Pro code. That is about your purchase and your device, not about your entries (see <a href="#pro-code">Pro code</a>).</li>
+  <li>The app contacts our services only if you use a <a href="#pro-code">Pro code</a> (that is about your purchase and your device, not about your entries) or switch on <a href="#road-sync">“Sync on the road too”</a> (then encrypted, and only your devices can read it).</li>
 </ul>
 
 <h3>Controller</h3>
@@ -184,8 +190,8 @@ of your own encrypted backup if you create one. We have no access to it.</p>
   <li><strong>Camera / photos / files:</strong> only when you take or choose a picture of a receipt or contract.</li>
   <li><strong>Fingerprint / face / device PIN:</strong> only for the optional app lock. The operating system performs the check; the app receives no biometric data.</li>
   <li><strong>Run at startup:</strong> to reschedule reminders after the device restarts.</li>
-  <li><strong>Internet:</strong> only for the sync with your PC in your own Wi-Fi and for a Pro code. If you use neither, the app makes no connection.</li>
-  <li><strong>Nearby devices (from Android 17):</strong> only when you pair your phone with your PC, so that the app can reach it in your Wi-Fi.</li>
+  <li><strong>Internet:</strong> only for the sync between your devices and for a Pro code. If you use neither, the app makes no connection.</li>
+  <li><strong>Nearby devices (from Android 17):</strong> only when you pair your devices, so that they can reach each other in your Wi-Fi.</li>
 </ul>
 
 <h3>Sending a cancellation</h3>
@@ -198,15 +204,21 @@ or provider applies.</p>
 of Windows on a PC. Images and recognised text are not sent anywhere for this. We have turned off the usage statistics that ML Kit can
 otherwise send to Google.</p>
 
-<h3 id="sync">Sync between phone and PC (optional)</h3>
-<p>If you like, you can pair your phone with your PC. Both then sync your entries, photos, PDFs, sender details and some settings. This happens
-directly between your devices in your own Wi-Fi and is end-to-end encrypted. There is no server for it, and nothing of it reaches us.</p>
+<h3 id="sync">Sync between your devices (optional)</h3>
+<p>If you like, you can pair your devices. They then sync your entries, photos, PDFs, sender details and some settings. This happens
+directly between your devices in your own Wi-Fi or a hotspot and is end-to-end encrypted. Unless you switch on “Sync on the road too” (see below), none of it goes over a server.</p>
 <ul>
-  <li>To pair, you scan a code shown on the PC or type it in. It works once and for five minutes. The QR code is read by the scanner of Google Play services; the app only receives its content.</li>
-  <li>Each device remembers the name of the other one and a key. The key is stored protected on the device and is in no backup. During a sync the PC also learns from the phone whether Pro is active there.</li>
-  <li>Without a pairing the phone does not look for a PC, and the PC accepts no connections. It only waits for your phone while you have the pairing code open on the PC.</li>
-  <li>You can end the pairing in the settings at any time. The entries then stay on both devices.</li>
+  <li>Up to version 2.2.0, a PC syncs with up to three phones. From version 2.3.0, up to four devices sync, any two directly with each other, also without a PC.</li>
+  <li>To pair, one device shows a code, and you scan it with the other one or type it in. It works once and for five minutes. The QR code is read by the scanner of Google Play services; the app only receives its content.</li>
+  <li>Paired devices remember the name of the other one and a key. The key is stored protected on the device and is in no backup. During a sync they also learn whether Pro is active on the other device.</li>
+  <li>From version 2.3.0, paired devices introduce each other: the name, the key for connecting and the address in the Wi-Fi go encrypted from one of your devices to the next.</li>
+  <li>Without a pairing the app does not look for other devices and accepts no connections, except while you have the pairing code open. A phone or tablet only accepts connections while the app is open there.</li>
+  <li>You can end the pairing in the settings at any time. The entries then stay on all devices.</li>
 </ul>
+
+<h3 id="road-sync">Sync on the road too (optional, off at first)</h3>
+<p>From version 2.3.0 you can switch on “Sync on the road too”. Changes then go over our server at sync.azappslabs.com whenever your devices can't reach each other on Wi-Fi or a hotspot. They are encrypted on your device, and only your connected devices hold the key. We can't read the contents. The server holds only the encrypted package, a random-looking identifier of the connection, its size and the time. We use this only to pass the package on to your other device (legal basis: Art. 6(1)(b) GDPR). Photos and PDFs never go over the server.</p>
+<p>A package is deleted once the other device has fetched it, otherwise after 30 days. The service runs at Cloudflare, Inc. (USA), which processes the data on our behalf; it is stored in the EU. Cloudflare receives your IP address. We use it only to limit the number of requests and don't store it. Where Cloudflare processes data outside the EU, it relies on the EU-US Data Privacy Framework and standard contractual clauses.</p>
 
 <h3>Backups</h3>
 <p>Automatic Android cloud backup is disabled for DeadlineGuard. A backup is only made if you create one yourself
@@ -245,7 +257,7 @@ as the law requires.</p>
 </ul>
 
 <h3>Your rights</h3>
-<p>Only you have your entries, so we can neither disclose nor delete them. For the data from Pro codes and purchase reports you have the
+<p>Only you can read your entries, so we can neither disclose nor delete them. Packages for “Sync on the road too” delete themselves (see above). For the data from Pro codes and purchase reports you have the
 right to access, rectification, erasure, restriction of processing, data portability and objection. Write to us at
 <a href="mailto:kontakt@azappslabs.com">kontakt@azappslabs.com</a>. You also have the right to lodge a complaint with a data protection authority.</p>
 
